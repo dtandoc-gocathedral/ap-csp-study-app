@@ -1,0 +1,121 @@
+{
+  "rounds": [
+    {
+      "id": "round-1",
+      "title": "Round 1",
+      "category": "CRD",
+      "categoryLabel": "Creative Development",
+      "subtitle": "Program design, functions, purpose, input/output, libraries",
+      "rulesReminder": "Pick a runner, discuss quietly, and be ready to explain why.",
+      "questionIds": [
+        "relay-crd-1",
+        "relay-crd-2",
+        "relay-crd-3",
+        "relay-crd-4"
+      ]
+    },
+    {
+      "id": "round-2",
+      "title": "Round 2",
+      "category": "DAT",
+      "categoryLabel": "Data",
+      "subtitle": "Binary, compression, data cleaning, and drawing conclusions from data",
+      "rulesReminder": "Watch for AP wording traps about correlation, causation, and representation.",
+      "questionIds": [
+        "relay-dat-1",
+        "relay-dat-2",
+        "relay-dat-3",
+        "relay-dat-4"
+      ]
+    },
+    {
+      "id": "round-3",
+      "title": "Round 3",
+      "category": "AAP",
+      "categoryLabel": "Algorithms and Programming",
+      "subtitle": "Lists, iteration, abstraction, searching, and code tracing",
+      "rulesReminder": "Remember: AP pseudocode starts lists at 1, App Lab JavaScript starts lists at 0.",
+      "questionIds": [
+        "relay-aap-1",
+        "relay-aap-2",
+        "relay-aap-3",
+        "relay-aap-4"
+      ]
+    },
+    {
+      "id": "round-4",
+      "title": "Round 4",
+      "category": "CSN",
+      "categoryLabel": "Computing Systems and Networks",
+      "subtitle": "Protocols, packets, DNS, routing, and fault tolerance",
+      "rulesReminder": "Separate the jobs of DNS, IP, TCP, UDP, and HTTP before answering.",
+      "questionIds": [
+        "relay-csn-1",
+        "relay-csn-2",
+        "relay-csn-3",
+        "relay-csn-4"
+      ]
+    },
+    {
+      "id": "round-5",
+      "title": "Round 5",
+      "category": "IOC",
+      "categoryLabel": "Impact of Computing",
+      "subtitle": "Privacy, security, bias, and impacts of computing innovations",
+      "rulesReminder": "Strong answers name a concrete stakeholder, benefit, harm, or tradeoff.",
+      "questionIds": [
+        "relay-ioc-1",
+        "relay-ioc-2",
+        "relay-ioc-3",
+        "relay-ioc-4"
+      ]
+    },
+    {
+      "id": "lightning",
+      "title": "Lightning Round",
+      "category": "MIXED",
+      "categoryLabel": "Mixed Review",
+      "subtitle": "First buzz wins. Correct = +2. Wrong = -1.",
+      "rulesReminder": "No conferring. Fast pace. Five quick questions.",
+      "questionIds": [
+        "lightning-1",
+        "lightning-2",
+        "lightning-3",
+        "lightning-4",
+        "lightning-5"
+      ]
+    }
+  ],
+  "lightningQuestions": [
+    {
+      "id": "lightning-1",
+      "prompt": "How many unique values can be represented with 8 bits?",
+      "correctAnswer": "256",
+      "explanation": "2^8 = 256."
+    },
+    {
+      "id": "lightning-2",
+      "prompt": "What protocol translates a domain name like google.com into an IP address?",
+      "correctAnswer": "DNS",
+      "explanation": "DNS maps domain names to IP addresses."
+    },
+    {
+      "id": "lightning-3",
+      "prompt": "True or False: Lossless compression permanently removes data to make files smaller.",
+      "correctAnswer": "False",
+      "explanation": "Lossless compression preserves the original data exactly."
+    },
+    {
+      "id": "lightning-4",
+      "prompt": "In AP pseudocode, what index does the first element of a list have? What about in App Lab JavaScript?",
+      "correctAnswer": "AP pseudocode starts at 1. App Lab JavaScript starts at 0.",
+      "explanation": "This is one of the most common AP CSP indexing traps."
+    },
+    {
+      "id": "lightning-5",
+      "prompt": "A program produces the wrong answer even though it runs without crashing. What type of error is this?",
+      "correctAnswer": "Logic error",
+      "explanation": "Logic errors let the program run, but the algorithm is wrong."
+    }
+  ]
+}

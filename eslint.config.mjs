@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    "relay-race-build/**",
+    "presentation-work/**",
   ]),
 ]);
 

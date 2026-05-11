@@ -1,0 +1,6 @@
+task mode: template-following
+primary deck-profile: template-following
+secondary profile gates: consumer-retail (classroom display rhythm)
+required proof objects: cover, rules, scoreboard, round intros, question slides, answer reveals, lightning round
+source requirements: preserve black-and-gold relay-race visual language from csp_relay_race.html/pdf
+known missing inputs: no original PPTX template, so deck recreates the style natively for classroom display

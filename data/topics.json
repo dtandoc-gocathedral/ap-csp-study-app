@@ -1,0 +1,37 @@
+[
+  {
+    "id": "CRD",
+    "label": "Creative Development",
+    "examWeight": "10-13%",
+    "color": "sky",
+    "description": "Program purpose, input and output, iterative design, debugging, APIs, documentation, and event-driven thinking."
+  },
+  {
+    "id": "DAT",
+    "label": "Data",
+    "examWeight": "17-22%",
+    "color": "emerald",
+    "description": "Binary representation, compression, data cleaning, visualization, and how data can mislead or reinforce bias."
+  },
+  {
+    "id": "AAP",
+    "label": "Algorithms and Programming",
+    "examWeight": "30-35%",
+    "color": "amber",
+    "description": "Variables, conditionals, functions, lists, loops, code tracing, and algorithm efficiency."
+  },
+  {
+    "id": "CSN",
+    "label": "Computing Systems and Networks",
+    "examWeight": "11-15%",
+    "color": "rose",
+    "description": "The Internet, protocols, packets, redundancy, fault tolerance, and communication tradeoffs."
+  },
+  {
+    "id": "IOC",
+    "label": "Impact of Computing",
+    "examWeight": "21-26%",
+    "color": "violet",
+    "description": "Privacy, cybersecurity, encryption, bias, digital ownership, and the social impacts of innovation."
+  }
+]

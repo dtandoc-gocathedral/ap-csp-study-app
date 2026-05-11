@@ -1,0 +1,5 @@
+preserve: bold black/gold palette, uppercase labels, rounded pills, teacher-game energy, simple scorekeeping
+improve: convert teacher packet into player-facing projection deck with reveal flow
+do not imitate: dense print layout, answer-key table pages, letter-sized page proportions
+brand/assets: no external logos required; use native shapes and typography only
+insertion contract: every question becomes a pair of slides (question + answer) with consistent nav controls

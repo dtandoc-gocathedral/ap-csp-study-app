@@ -1,0 +1,3 @@
+thesis: turn the relay-race packet into a clean classroom-display deck that lets the teacher reveal one answer at a time.
+audience: AP CSP teacher projecting the game to students.
+arc: intro -> rules -> scoreboard -> round menu -> round intros -> question/reveal pairs -> lightning tiebreaker.

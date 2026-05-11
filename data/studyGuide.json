@@ -1,0 +1,498 @@
+[
+  {
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "examWeight": "10-13%",
+    "overview": "CRD is about how a program is designed, tested, improved, and communicated. AP questions often hide the simple idea under design language.",
+    "sections": [
+      {
+        "title": "Program Purpose, Inputs, and Outputs",
+        "concepts": [
+          {
+            "term": "Program purpose",
+            "definition": "The job the program is trying to do for a user or system.",
+            "apTrap": "Students often describe how the program works instead of what it accomplishes.",
+            "example": "A calorie tracker helps a user log meals and see daily totals.",
+            "commonMistake": "Calling a variable or loop the purpose of the program.",
+            "selfCheck": "Can you explain what the program does in one sentence without naming code lines?"
+          },
+          {
+            "term": "Input",
+            "definition": "Data sent into a program, such as clicks, typed values, sensor readings, or imported files.",
+            "apTrap": "A formula is not an input unless the user or another system provides it.",
+            "example": "A typed Fahrenheit value is input to a temperature converter.",
+            "commonMistake": "Confusing the output screen with the input.",
+            "selfCheck": "Who or what provides the data before the program uses it?"
+          },
+          {
+            "term": "Output",
+            "definition": "Information a program sends out, such as text, sound, images, or actions.",
+            "apTrap": "Output is what leaves the program, not the code that computes it.",
+            "example": "A Celsius value displayed on screen is an output.",
+            "commonMistake": "Saying the user's keyboard is an output.",
+            "selfCheck": "What does the program communicate back after processing the input?"
+          }
+        ]
+      },
+      {
+        "title": "Development Process",
+        "concepts": [
+          {
+            "term": "Iterative development",
+            "definition": "Building a program in repeated cycles of design, test, feedback, and revision.",
+            "apTrap": "Iteration in development is not the same as a programming loop.",
+            "example": "Students test a prototype app, collect feedback, and redesign the layout.",
+            "commonMistake": "Using the word iterative only to describe repeated code execution.",
+            "selfCheck": "Is the repetition happening in the product design process or in the code?"
+          },
+          {
+            "term": "Testing",
+            "definition": "Running cases to see whether a program behaves as expected.",
+            "apTrap": "One successful test does not prove the program is correct for all inputs.",
+            "example": "A form is tested with normal, empty, and invalid entries.",
+            "commonMistake": "Only testing the easiest case.",
+            "selfCheck": "Did you include edge cases and unexpected input?"
+          },
+          {
+            "term": "Debugging",
+            "definition": "Finding and fixing problems in a program.",
+            "apTrap": "AP questions may separate syntax, runtime, and logic errors.",
+            "example": "Changing Name to name fixes a case-sensitive variable error.",
+            "commonMistake": "Calling every wrong answer a syntax error.",
+            "selfCheck": "Did the program fail to run, crash while running, or run but produce the wrong answer?"
+          }
+        ]
+      },
+      {
+        "title": "Documentation, Libraries, and APIs",
+        "concepts": [
+          {
+            "term": "Documentation",
+            "definition": "Written explanation that helps people understand or use code.",
+            "apTrap": "Comments help humans, not the computer.",
+            "example": "A procedure comment explains what parameters mean and what is returned.",
+            "commonMistake": "Thinking comments change program behavior.",
+            "selfCheck": "Would another programmer know how to use this function?"
+          },
+          {
+            "term": "Library",
+            "definition": "A collection of prewritten code that can be reused in a program.",
+            "apTrap": "Using a library does not mean you understand every line inside it.",
+            "example": "A chart library draws graphs from a dataset.",
+            "commonMistake": "Assuming libraries remove the need for testing.",
+            "selfCheck": "What work is the library doing so the programmer does not have to rewrite it?"
+          },
+          {
+            "term": "API",
+            "definition": "Rules for how software components communicate, often through callable functions or web requests.",
+            "apTrap": "An API is not the same thing as the data it returns.",
+            "example": "A weather API returns forecast data when an app sends a city name.",
+            "commonMistake": "Calling any website an API.",
+            "selfCheck": "What request do you send, and what response do you get back?"
+          },
+          {
+            "term": "Event-driven programming",
+            "definition": "Code runs when a specific event happens, such as a button click or timer.",
+            "apTrap": "It is different from sequential code that simply runs top to bottom once.",
+            "example": "A quiz app waits for the user to tap Submit before checking the answer.",
+            "commonMistake": "Assuming all lines run immediately when the app opens.",
+            "selfCheck": "What event causes this code block to run?"
+          }
+        ]
+      },
+      {
+        "title": "Quick Self-Check",
+        "concepts": [
+          {
+            "term": "Exam wording trap",
+            "definition": "When AP wording sounds technical but still asks a basic idea about purpose or data flow.",
+            "apTrap": "If the answer choices mix code pieces with user actions, look for the actual input and output.",
+            "example": "The program code is not input; the typed value is.",
+            "commonMistake": "Picking the choice with the most computer vocabulary.",
+            "selfCheck": "Can you restate the question in plain English first?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "examWeight": "17-22%",
+    "overview": "DAT focuses on how information is represented, compressed, cleaned, visualized, and interpreted. AP CSP likes to test whether students overclaim from data.",
+    "sections": [
+      {
+        "title": "Binary, Bits, Bytes, and Limits",
+        "concepts": [
+          {
+            "term": "Bit and byte",
+            "definition": "A bit is a 0 or 1. A byte is 8 bits.",
+            "apTrap": "More bits means more possible values, not always more useful information.",
+            "example": "8 bits can represent 256 unique values.",
+            "commonMistake": "Thinking 8 bits represent only values 0 through 8.",
+            "selfCheck": "Can you compute 2^n for a given number of bits?"
+          },
+          {
+            "term": "Overflow",
+            "definition": "When a value is too large to fit in the number of bits available.",
+            "apTrap": "AP CSP does not require a specific hardware behavior, only that the limit exists.",
+            "example": "A 4-bit unsigned value cannot store 19.",
+            "commonMistake": "Assuming all numbers can be stored exactly.",
+            "selfCheck": "What is the largest value possible with the given bits?"
+          },
+          {
+            "term": "Round-off error",
+            "definition": "A small difference caused when a number cannot be represented exactly with finite bits.",
+            "apTrap": "Computers approximate many real numbers.",
+            "example": "A decimal like 0.1 may be stored approximately.",
+            "commonMistake": "Believing floating-point values are always exact.",
+            "selfCheck": "Is the problem from too few bits or from impossible exact representation?"
+          }
+        ]
+      },
+      {
+        "title": "Text, Images, and Compression",
+        "concepts": [
+          {
+            "term": "ASCII and Unicode",
+            "definition": "Encoding systems that map characters to numeric values.",
+            "apTrap": "Unicode expands the number of supported characters beyond ASCII.",
+            "example": "Unicode can represent accented letters and emoji that ASCII cannot.",
+            "commonMistake": "Thinking ASCII stores every language symbol.",
+            "selfCheck": "Would this character still work if only ASCII were available?"
+          },
+          {
+            "term": "Pixels and RGB",
+            "definition": "A pixel stores a color value; RGB uses red, green, and blue intensity values.",
+            "apTrap": "More bits per pixel means more possible colors.",
+            "example": "24-bit color uses 8 bits each for red, green, and blue.",
+            "commonMistake": "Confusing image size with color depth.",
+            "selfCheck": "Does the question ask about resolution or the number of colors?"
+          },
+          {
+            "term": "Lossless vs lossy compression",
+            "definition": "Lossless can reconstruct original data perfectly; lossy discards some data for smaller size.",
+            "apTrap": "Lossy is not always bad; it is a tradeoff between size and fidelity.",
+            "example": "ZIP is lossless. JPEG is lossy.",
+            "commonMistake": "Thinking lossless always makes smaller files than lossy.",
+            "selfCheck": "Could you restore the exact original after decompression?"
+          }
+        ]
+      },
+      {
+        "title": "Data Analysis",
+        "concepts": [
+          {
+            "term": "Data cleaning",
+            "definition": "Detecting and fixing invalid, duplicate, missing, or misleading values before analysis.",
+            "apTrap": "Bad data leads to bad conclusions even if the graph looks polished.",
+            "example": "Removing a survey entry of 999 study hours prevents a skewed mean.",
+            "commonMistake": "Treating obvious errors as meaningful outliers.",
+            "selfCheck": "Is this value plausible for the real situation?"
+          },
+          {
+            "term": "Correlation vs causation",
+            "definition": "Correlation means two variables change together; causation means one directly causes the other.",
+            "apTrap": "AP frequently tests whether a third factor explains both trends.",
+            "example": "Ice cream sales and shark attacks both rise in summer.",
+            "commonMistake": "Assuming one variable causes another just because a graph matches.",
+            "selfCheck": "What confounding variable could explain both?"
+          },
+          {
+            "term": "Algorithmic bias",
+            "definition": "Systematic unfairness that can come from biased training data, goals, or collection practices.",
+            "apTrap": "More data does not automatically remove bias if the dataset itself is skewed.",
+            "example": "A hiring model trained on biased past decisions learns the same pattern.",
+            "commonMistake": "Assuming computer output is objective just because it is automated.",
+            "selfCheck": "Who is underrepresented or unfairly treated by the data process?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "examWeight": "30-35%",
+    "overview": "AAP is the largest exam category. Students need to read code carefully, trace variables, compare algorithms, and notice AP pseudocode details.",
+    "sections": [
+      {
+        "title": "Variables, Conditionals, and Boolean Logic",
+        "concepts": [
+          {
+            "term": "Variable",
+            "definition": "A named storage location for a value that can change during a program.",
+            "apTrap": "Students sometimes confuse the variable with the literal value it currently stores.",
+            "example": "score might start at 0 and increase after each round.",
+            "commonMistake": "Thinking the variable name itself is the output.",
+            "selfCheck": "What value is currently stored after this line runs?"
+          },
+          {
+            "term": "Conditional",
+            "definition": "A decision statement that runs different code depending on whether a condition is true or false.",
+            "apTrap": "AND requires both parts true. OR requires at least one part true.",
+            "example": "if score >= 80 then show 'Pass'",
+            "commonMistake": "Treating AND and OR as interchangeable.",
+            "selfCheck": "Which exact inputs make the condition true?"
+          },
+          {
+            "term": "Boolean logic",
+            "definition": "Using true/false values in expressions.",
+            "apTrap": "Nested conditions can still be reasoned through one comparison at a time.",
+            "example": "age >= 13 AND age <= 17",
+            "commonMistake": "Ignoring one half of a compound condition.",
+            "selfCheck": "Did both comparisons need to succeed?"
+          }
+        ]
+      },
+      {
+        "title": "Functions and Abstraction",
+        "concepts": [
+          {
+            "term": "Function / procedure",
+            "definition": "A reusable block of code that may take inputs and may return a value.",
+            "apTrap": "Parameters are placeholders in the definition; arguments are actual values in the call.",
+            "example": "calcTax(price, rate)",
+            "commonMistake": "Calling the arguments the parameters.",
+            "selfCheck": "Which names appear in the function definition?"
+          },
+          {
+            "term": "Return value",
+            "definition": "The value given back by a function when it finishes.",
+            "apTrap": "Printing a value and returning a value are not the same.",
+            "example": "return total sends total back to the caller.",
+            "commonMistake": "Assuming console output changes the returned value.",
+            "selfCheck": "What does the caller receive after the function runs?"
+          },
+          {
+            "term": "Procedural abstraction",
+            "definition": "Hiding detailed steps inside a reusable procedure.",
+            "apTrap": "Abstraction simplifies use, not just code length.",
+            "example": "A sortScores() function hides the details of the sorting steps.",
+            "commonMistake": "Describing any function as abstraction without saying what detail is hidden.",
+            "selfCheck": "What does the caller not need to know anymore?"
+          }
+        ]
+      },
+      {
+        "title": "Lists, Loops, and Algorithms",
+        "concepts": [
+          {
+            "term": "List indexing",
+            "definition": "The position used to access items in a list.",
+            "apTrap": "AP pseudocode uses 1-based indexing. App Lab JavaScript uses 0-based indexing.",
+            "example": "In JavaScript, the first item is list[0]. In AP pseudocode, the first item is list[1].",
+            "commonMistake": "Forgetting the index system and skipping or repeating an item.",
+            "selfCheck": "Which language or notation is the question using?"
+          },
+          {
+            "term": "Traversal",
+            "definition": "Visiting every item in a list, usually with a loop.",
+            "apTrap": "Boundary errors matter: starting too early or ending too late changes the result.",
+            "example": "Loop through every score to count values above 90.",
+            "commonMistake": "Stopping before the last element.",
+            "selfCheck": "Does the loop reach every item exactly once?"
+          },
+          {
+            "term": "Search efficiency",
+            "definition": "How much work an algorithm does as the input size grows.",
+            "apTrap": "Binary search requires a sorted list.",
+            "example": "Linear search may check every element; binary search repeatedly halves the search space.",
+            "commonMistake": "Using binary search on unsorted data.",
+            "selfCheck": "Is the list sorted before the algorithm starts?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "examWeight": "11-15%",
+    "overview": "CSN explains how the Internet moves data reliably enough for large-scale communication. AP CSP often asks students to distinguish similar-looking protocol names.",
+    "sections": [
+      {
+        "title": "Networks and Addressing",
+        "concepts": [
+          {
+            "term": "IP address",
+            "definition": "A unique number used to identify a device on a network.",
+            "apTrap": "Humans usually use domain names, but routers use IP addresses for routing.",
+            "example": "A browser ultimately connects to a server IP address.",
+            "commonMistake": "Thinking DNS and IP are the same thing.",
+            "selfCheck": "Is the question asking for the numeric address or the system that finds it?"
+          },
+          {
+            "term": "DNS",
+            "definition": "The Domain Name System translates human-readable domain names into IP addresses.",
+            "apTrap": "DNS does not deliver webpage content; it helps find the destination.",
+            "example": "google.com is translated to an IP address using DNS.",
+            "commonMistake": "Calling HTTP the naming system.",
+            "selfCheck": "What happens before the browser can even start the request?"
+          },
+          {
+            "term": "Protocol",
+            "definition": "An agreed-upon set of rules for communication.",
+            "apTrap": "Different layers use different protocols for different jobs.",
+            "example": "IP handles addressing, TCP handles reliable transport, and HTTP handles web requests.",
+            "commonMistake": "Assuming one protocol does everything.",
+            "selfCheck": "Which exact communication problem is this protocol solving?"
+          }
+        ]
+      },
+      {
+        "title": "Packets and Reliability",
+        "concepts": [
+          {
+            "term": "Packet",
+            "definition": "A chunk of data sent across a network with metadata attached.",
+            "apTrap": "Packets may arrive out of order or be dropped.",
+            "example": "A large image file is split into many packets before traveling across the Internet.",
+            "commonMistake": "Thinking the entire file must travel as one unbroken stream.",
+            "selfCheck": "What advantage comes from splitting the message apart?"
+          },
+          {
+            "term": "TCP vs UDP",
+            "definition": "TCP emphasizes reliable ordered delivery; UDP emphasizes low overhead and speed.",
+            "apTrap": "UDP is not 'better' or 'worse' universally; it fits different use cases.",
+            "example": "Video calls and games often accept occasional packet loss to avoid lag.",
+            "commonMistake": "Claiming UDP guarantees order and delivery.",
+            "selfCheck": "Is the application more sensitive to delay or to missing data?"
+          },
+          {
+            "term": "HTTP and HTTPS",
+            "definition": "HTTP is a protocol for transferring web resources. HTTPS adds encryption through TLS.",
+            "apTrap": "HTTPS is not a separate internet altogether; it is HTTP secured by encryption.",
+            "example": "Online banking uses HTTPS to protect credentials and data in transit.",
+            "commonMistake": "Saying DNS encrypts webpage requests.",
+            "selfCheck": "Which part handles the security of the web request?"
+          }
+        ]
+      },
+      {
+        "title": "Fault Tolerance and Scale",
+        "concepts": [
+          {
+            "term": "Redundancy",
+            "definition": "Extra components or paths that keep a system working when one part fails.",
+            "apTrap": "Redundancy improves reliability, not automatically speed.",
+            "example": "Multiple routes between routers let traffic continue when one connection fails.",
+            "commonMistake": "Explaining redundancy only as making the network faster.",
+            "selfCheck": "What failure can the system survive because of the extra path?"
+          },
+          {
+            "term": "Fault tolerance",
+            "definition": "A system's ability to continue functioning despite failures.",
+            "apTrap": "It often comes from redundancy and rerouting.",
+            "example": "The Internet keeps working even when some routers go offline.",
+            "commonMistake": "Thinking fault tolerant means the system never fails at all.",
+            "selfCheck": "Can the overall system keep going even if a component stops?"
+          },
+          {
+            "term": "Parallel and distributed computing",
+            "definition": "Using multiple processors or devices to work on tasks simultaneously.",
+            "apTrap": "Distributed systems trade simplicity for speed, scale, or reliability.",
+            "example": "A search engine uses many servers to process requests for many users at once.",
+            "commonMistake": "Believing one computer must do all the work alone.",
+            "selfCheck": "What benefit comes from splitting the work across devices?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "examWeight": "21-26%",
+    "overview": "IOC asks students to judge the benefits, harms, risks, and tradeoffs of computing innovations. Specific reasoning matters more than vague opinions.",
+    "sections": [
+      {
+        "title": "Privacy and Security",
+        "concepts": [
+          {
+            "term": "PII",
+            "definition": "Personally identifiable information that can identify a specific person.",
+            "apTrap": "Context matters: a name alone may or may not identify someone, but a full record often does.",
+            "example": "Social Security numbers and personal email addresses are strong PII examples.",
+            "commonMistake": "Assuming only financial data counts as sensitive.",
+            "selfCheck": "Could this data reasonably be tied back to one person?"
+          },
+          {
+            "term": "Phishing and malware",
+            "definition": "Phishing tricks users into revealing information; malware is harmful software.",
+            "apTrap": "Phishing is a social engineering attack even if it uses a fake technical-looking website.",
+            "example": "An attacker sends a fake school email asking a student to reset a password.",
+            "commonMistake": "Calling every cyberattack a virus.",
+            "selfCheck": "Is the attacker exploiting code or exploiting trust?"
+          },
+          {
+            "term": "MFA",
+            "definition": "Multi-factor authentication uses more than one type of evidence to verify identity.",
+            "apTrap": "Two passwords are not two factors if both are the same kind of evidence.",
+            "example": "A password plus a temporary phone code uses two factors.",
+            "commonMistake": "Treating two knowledge-based checks as MFA.",
+            "selfCheck": "Are the factors from different categories such as know, have, or are?"
+          }
+        ]
+      },
+      {
+        "title": "Encryption",
+        "concepts": [
+          {
+            "term": "Symmetric key encryption",
+            "definition": "The same secret key is used to encrypt and decrypt.",
+            "apTrap": "The hard part is sharing the secret key safely.",
+            "example": "Two devices must already share a secure secret before using the key.",
+            "commonMistake": "Thinking the key can be sent openly without risk.",
+            "selfCheck": "How do both sides get the shared key safely?"
+          },
+          {
+            "term": "Public key encryption",
+            "definition": "A public key encrypts data and only the matching private key can decrypt it.",
+            "apTrap": "The private key is never shared.",
+            "example": "A browser uses a server's public key to begin a secure session.",
+            "commonMistake": "Saying the public and private keys are both secret or both shared.",
+            "selfCheck": "Which key is safe to distribute widely?"
+          },
+          {
+            "term": "Digital certificate trust",
+            "definition": "Browsers rely on certificate authorities to verify that a public key belongs to the expected site.",
+            "apTrap": "Encryption alone does not prove identity without trust infrastructure.",
+            "example": "HTTPS warnings appear when a certificate is invalid.",
+            "commonMistake": "Believing any public key must belong to the real website.",
+            "selfCheck": "How does the browser know the server is who it claims to be?"
+          }
+        ]
+      },
+      {
+        "title": "Ownership, Ethics, and Impact",
+        "concepts": [
+          {
+            "term": "Copyright and Creative Commons",
+            "definition": "Copyright protects creators' works. Creative Commons licenses let creators predefine how others may use the work.",
+            "apTrap": "Free to access does not always mean free to reuse.",
+            "example": "A CC BY image can be reused if attribution is given.",
+            "commonMistake": "Assuming anything found online is public domain.",
+            "selfCheck": "What rights did the creator actually grant?"
+          },
+          {
+            "term": "Open source",
+            "definition": "Software whose source code is available under a license allowing inspection, modification, and distribution.",
+            "apTrap": "Open source still has license rules.",
+            "example": "A class project may build on an open-source library if the license terms are followed.",
+            "commonMistake": "Treating open source as meaning no conditions.",
+            "selfCheck": "What obligations come with the license?"
+          },
+          {
+            "term": "Beneficial and harmful effects",
+            "definition": "Most computing innovations create both positive outcomes and possible risks.",
+            "apTrap": "AP answers are strongest when they name a specific stakeholder and effect.",
+            "example": "Smart traffic systems reduce congestion but may raise privacy concerns.",
+            "commonMistake": "Giving only vague claims like 'technology is good' or 'technology is bad.'",
+            "selfCheck": "Who benefits, who might be harmed, and how exactly?"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+source html: /Users/dtandoc/Library/Application Support/Claude/local-agent-mode-sessions/cd146643-e255-4184-9335-7cc68e205b61/a79ae4b5-3a04-447d-9bbf-fe0ebacdb7a2/local_882c8d9b-0710-4a10-8306-48e3144aec20/outputs/csp_relay_race.html
+style source: csp_relay_race packet (gold cover, black headers, colored big-idea tags, strong boxed cards)
+content source: all 20 relay-race questions plus lightning round from the teacher packet

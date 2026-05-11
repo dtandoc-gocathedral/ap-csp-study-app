@@ -1,0 +1,2848 @@
+[
+  {
+    "id": "relay-crd-1",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "easy",
+    "questionType": "multiple-choice",
+    "prompt": "A program asks the user to enter a temperature in Fahrenheit and then displays the converted value in Celsius. Which choice correctly identifies the input and the output?",
+    "choices": [
+      "A. Input: Celsius value; Output: Fahrenheit value",
+      "B. Input: Fahrenheit value entered by the user; Output: Celsius value displayed on screen",
+      "C. Input: the conversion formula; Output: the temperature",
+      "D. Input: the program code; Output: the user's keyboard"
+    ],
+    "correctAnswer": "B",
+    "explanation": "The user provides the Fahrenheit value to the program, and the program displays the Celsius value as output.",
+    "commonMistake": "Students sometimes pick the formula or the code because they sound technical, but those are not the user-provided input.",
+    "studyGuideReference": "CRD > Program Purpose, Inputs, and Outputs",
+    "tags": [
+      "relay",
+      "input-output",
+      "temperature",
+      "mc"
+    ]
+  },
+  {
+    "id": "relay-crd-2",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "A student writes the following App Lab code: function greetUser(name) { console.log(\"Hello, \" + Name + \"!\"); } greetUser(\"Alex\"); Identify the type of error and explain the cause.",
+    "correctAnswer": "It is a runtime or reference-style error caused by using Name instead of name. JavaScript is case-sensitive, so Name is undefined.",
+    "acceptableAnswers": [
+      "runtime error",
+      "reference error",
+      "Name vs name",
+      "case-sensitive",
+      "undefined"
+    ],
+    "explanation": "The code refers to Name with a capital N, but the parameter is name with a lowercase n.",
+    "commonMistake": "A common mistake is calling this a syntax error. The code can be parsed, but it fails when it tries to use an undefined identifier.",
+    "studyGuideReference": "CRD > Development Process",
+    "tags": [
+      "relay",
+      "debugging",
+      "case-sensitivity",
+      "short-answer"
+    ]
+  },
+  {
+    "id": "relay-crd-3",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "A developer wants to add a mapping feature to an app without writing all the location and routing code from scratch. Explain how an API or software library helps and give one benefit.",
+    "correctAnswer": "An API or library provides prewritten functions the developer can call, which saves time and reduces the amount of new code that must be written and tested.",
+    "acceptableAnswers": [
+      "prewritten code",
+      "reusable",
+      "saves time",
+      "reduces bugs",
+      "focus on unique features"
+    ],
+    "explanation": "Libraries and APIs let programmers reuse tested behavior instead of rebuilding everything themselves.",
+    "commonMistake": "Students often name the feature but forget to say what abstraction or reuse the API provides.",
+    "studyGuideReference": "CRD > Documentation, Libraries, and APIs",
+    "tags": [
+      "relay",
+      "api",
+      "libraries",
+      "short-answer"
+    ]
+  },
+  {
+    "id": "relay-crd-4",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "code-trace",
+    "prompt": "What is displayed when the following code runs?",
+    "codeSnippet": "function checkAge(age) {\n  if (age >= 13 && age <= 17) {\n    return \"Teen\";\n  } else {\n    return \"Not Teen\";\n  }\n}\nconsole.log(checkAge(15));\nconsole.log(checkAge(10));",
+    "correctAnswer": "Teen, then Not Teen",
+    "acceptableAnswers": [
+      "Teen, then Not Teen"
+    ],
+    "explanation": "The first call returns Teen because 15 satisfies both comparisons. The second call returns Not Teen because 10 fails the first comparison.",
+    "commonMistake": "Students often read the AND condition as if only one side needs to be true.",
+    "studyGuideReference": "CRD > Development Process",
+    "tags": [
+      "relay",
+      "code-trace",
+      "boolean",
+      "and"
+    ],
+    "traceTable": [
+      {
+        "step": "checkAge(15)",
+        "variables": "age = 15",
+        "result": "15 >= 13 is true and 15 <= 17 is true -> return Teen"
+      },
+      {
+        "step": "checkAge(10)",
+        "variables": "age = 10",
+        "result": "10 >= 13 is false -> return Not Teen"
+      }
+    ]
+  },
+  {
+    "id": "relay-dat-1",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "easy",
+    "questionType": "multiple-choice",
+    "prompt": "A digital image uses 4 bits per pixel to store color information. How many unique colors can the image represent?",
+    "choices": [
+      "A. 4",
+      "B. 8",
+      "C. 16",
+      "D. 256"
+    ],
+    "correctAnswer": "C",
+    "explanation": "With n bits, the number of possible values is 2^n. For 4 bits, 2^4 = 16.",
+    "commonMistake": "A common trap is matching the number of bits to the number of values directly instead of using powers of two.",
+    "studyGuideReference": "DAT > Binary, Bits, Bytes, and Limits",
+    "tags": [
+      "relay",
+      "bits",
+      "images",
+      "mc"
+    ]
+  },
+  {
+    "id": "relay-dat-2",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "A student uses lossless compression on a video file and lossy compression on an audio file. Which statement best describes the difference?",
+    "choices": [
+      "A. Lossless compression always produces a smaller file than lossy compression.",
+      "B. Lossless compression perfectly reconstructs the original data, while lossy compression permanently removes some data to reduce size.",
+      "C. Lossy compression is only used for text files; lossless compression is used for media files.",
+      "D. Both methods produce identical results on video files."
+    ],
+    "correctAnswer": "B",
+    "explanation": "Lossless compression preserves all original data. Lossy compression removes some data permanently in exchange for a smaller file size.",
+    "commonMistake": "Students often assume lossless means 'better' in every situation or that it always compresses more.",
+    "studyGuideReference": "DAT > Text, Images, and Compression",
+    "tags": [
+      "relay",
+      "compression",
+      "mc"
+    ]
+  },
+  {
+    "id": "relay-dat-3",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "medium",
+    "questionType": "scenario",
+    "prompt": "A researcher finds a survey entry claiming a student studied 999 hours in one week. Identify one problem this creates and one way to address it before analysis.",
+    "correctAnswer": "The value is likely invalid and would skew the analysis, especially averages. It should be removed, flagged, or corrected before computing statistics.",
+    "acceptableAnswers": [
+      "outlier",
+      "skew",
+      "invalid data",
+      "remove",
+      "flag",
+      "cleaning"
+    ],
+    "explanation": "Impossible values can distort measures like the mean and create misleading graphs or conclusions.",
+    "commonMistake": "Students sometimes treat every strange value as meaningful instead of checking plausibility.",
+    "studyGuideReference": "DAT > Data Analysis",
+    "tags": [
+      "relay",
+      "data-cleaning",
+      "outlier",
+      "scenario"
+    ]
+  },
+  {
+    "id": "relay-dat-4",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "A graph shows that cities with more ice cream shops tend to have higher crime rates. A student says eating ice cream causes crime. Explain why that conclusion is flawed using the correct statistical term.",
+    "correctAnswer": "The student is confusing correlation with causation. A third factor such as temperature or season could increase both ice cream sales and crime without one causing the other.",
+    "acceptableAnswers": [
+      "correlation",
+      "causation",
+      "confounding variable",
+      "temperature",
+      "season"
+    ],
+    "explanation": "A correlation alone does not prove a cause-and-effect relationship.",
+    "commonMistake": "A very common AP trap is to treat any matching trend as proof of a direct cause.",
+    "studyGuideReference": "DAT > Data Analysis",
+    "tags": [
+      "relay",
+      "correlation",
+      "causation",
+      "short-answer"
+    ]
+  },
+  {
+    "id": "relay-aap-1",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "code-trace",
+    "prompt": "What is the value of total after the following code executes?",
+    "codeSnippet": "var total = 0;\nvar nums = [3, 7, 2, 9, 5];\nfor (var i = 0; i < nums.length; i++) {\n  if (nums[i] > 4) {\n    total = total + nums[i];\n  }\n}",
+    "correctAnswer": "21",
+    "acceptableAnswers": [
+      "21"
+    ],
+    "explanation": "Only values greater than 4 are added: 7, 9, and 5. Their sum is 21.",
+    "commonMistake": "Students often forget to skip values that fail the conditional.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "relay",
+      "loop",
+      "list",
+      "code-trace"
+    ],
+    "traceTable": [
+      {
+        "step": "Start",
+        "variables": "total = 0",
+        "result": "No numbers processed yet"
+      },
+      {
+        "step": "i = 0",
+        "variables": "nums[0] = 3",
+        "result": "3 is not greater than 4 -> total stays 0"
+      },
+      {
+        "step": "i = 1",
+        "variables": "nums[1] = 7",
+        "result": "Add 7 -> total becomes 7"
+      },
+      {
+        "step": "i = 2",
+        "variables": "nums[2] = 2",
+        "result": "Skip -> total stays 7"
+      },
+      {
+        "step": "i = 3",
+        "variables": "nums[3] = 9",
+        "result": "Add 9 -> total becomes 16"
+      },
+      {
+        "step": "i = 4",
+        "variables": "nums[4] = 5",
+        "result": "Add 5 -> total becomes 21"
+      }
+    ]
+  },
+  {
+    "id": "relay-aap-2",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "code-trace",
+    "prompt": "What does the list pets contain after this code runs?",
+    "codeSnippet": "var pets = [\"cat\", \"dog\", \"snake\", \"bird\"];\npets.splice(1, 1);\npets.push(\"fish\");\npets.push(\"hamster\");\nconsole.log(pets);",
+    "correctAnswer": "[\"cat\", \"snake\", \"bird\", \"fish\", \"hamster\"]",
+    "acceptableAnswers": [
+      "[\"cat\", \"snake\", \"bird\", \"fish\", \"hamster\"]"
+    ],
+    "explanation": "splice(1,1) removes dog at index 1, then fish and hamster are appended to the end of the list.",
+    "commonMistake": "Students often forget that JavaScript lists are 0-indexed, so index 1 is the second element.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "relay",
+      "lists",
+      "splice",
+      "code-trace"
+    ],
+    "traceTable": [
+      {
+        "step": "Start",
+        "variables": "pets = [cat, dog, snake, bird]",
+        "result": "Original list"
+      },
+      {
+        "step": "splice(1,1)",
+        "variables": "remove index 1",
+        "result": "pets = [cat, snake, bird]"
+      },
+      {
+        "step": "push fish",
+        "variables": "append fish",
+        "result": "pets = [cat, snake, bird, fish]"
+      },
+      {
+        "step": "push hamster",
+        "variables": "append hamster",
+        "result": "pets = [cat, snake, bird, fish, hamster]"
+      }
+    ],
+    "apIndexWarning": "App Lab JavaScript lists start at index 0."
+  },
+  {
+    "id": "relay-aap-3",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "A programmer needs to search a sorted list of 1,024 student names for a specific name. Why is binary search more efficient than linear search?",
+    "choices": [
+      "A. Binary search checks every element in order, which is faster on sorted lists.",
+      "B. Binary search repeatedly divides the remaining search space in half, so it needs about 10 comparisons instead of up to 1,024.",
+      "C. Binary search only works on lists smaller than 100 elements.",
+      "D. Binary search and linear search have the same efficiency on sorted lists."
+    ],
+    "correctAnswer": "B",
+    "explanation": "Binary search is efficient because it halves the remaining possibilities each step. Since 2^10 = 1024, about 10 comparisons may be enough.",
+    "commonMistake": "Students often remember binary search is fast but forget it requires sorted data.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "relay",
+      "binary-search",
+      "efficiency",
+      "mc"
+    ]
+  },
+  {
+    "id": "relay-aap-4",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "Consider the function calcTax(price, rate) { var tax = price * rate; return price + tax; } Identify the parameters, state what the function returns, and explain how it demonstrates procedural abstraction.",
+    "correctAnswer": "The parameters are price and rate. The function returns the total price after tax. It demonstrates abstraction because the caller can use the procedure without knowing the internal calculation steps.",
+    "acceptableAnswers": [
+      "price and rate",
+      "parameters",
+      "total after tax",
+      "return",
+      "hides details",
+      "abstraction"
+    ],
+    "explanation": "A procedure creates abstraction by packaging a repeated idea behind a simple interface.",
+    "commonMistake": "Students often explain what the code does but forget to say what detail is hidden from the caller.",
+    "studyGuideReference": "AAP > Functions and Abstraction",
+    "tags": [
+      "relay",
+      "parameters",
+      "return",
+      "abstraction",
+      "short-answer"
+    ]
+  },
+  {
+    "id": "relay-csn-1",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "A game developer chooses UDP instead of TCP for player position updates in a fast-paced multiplayer game. Why?",
+    "choices": [
+      "A. UDP guarantees that all packets arrive in order.",
+      "B. UDP provides encryption that TCP does not.",
+      "C. UDP has lower overhead and latency because it does not require acknowledgments, which fits real-time updates where some packet loss is acceptable.",
+      "D. UDP is required by all internet-connected devices."
+    ],
+    "correctAnswer": "C",
+    "explanation": "Real-time games often prefer lower delay over perfect reliability, so occasional lost packets are acceptable if the next update arrives quickly.",
+    "commonMistake": "Students often memorize TCP as 'good' and UDP as 'bad' instead of thinking about the tradeoff.",
+    "studyGuideReference": "CSN > Packets and Reliability",
+    "tags": [
+      "relay",
+      "udp",
+      "tcp",
+      "mc"
+    ]
+  },
+  {
+    "id": "relay-csn-2",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "easy",
+    "questionType": "multiple-choice",
+    "prompt": "When a user types a domain name into a browser, which Internet component translates the domain name into an IP address before the browser connects?",
+    "choices": [
+      "A. HTTP",
+      "B. DNS",
+      "C. TCP",
+      "D. The router firewall"
+    ],
+    "correctAnswer": "B",
+    "explanation": "DNS maps the human-readable domain name to the numeric IP address that routers can use.",
+    "commonMistake": "Students often confuse DNS with HTTP because both are involved when loading a website.",
+    "studyGuideReference": "CSN > Networks and Addressing",
+    "tags": [
+      "relay",
+      "dns",
+      "ip",
+      "mc"
+    ]
+  },
+  {
+    "id": "relay-csn-3",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "A large image file is broken into many packets before being sent across the Internet. Explain one advantage of sending data as packets instead of one continuous stream.",
+    "correctAnswer": "Packets can be rerouted, interleaved with other traffic, and retransmitted individually if one is lost, which makes communication more flexible and reliable.",
+    "acceptableAnswers": [
+      "different routes",
+      "retransmit one packet",
+      "interleaving",
+      "reroute",
+      "packet loss"
+    ],
+    "explanation": "Packets let networks share bandwidth among many messages while recovering from congestion or failure more easily.",
+    "commonMistake": "Students often say only that packets make data faster without naming the actual network advantage.",
+    "studyGuideReference": "CSN > Packets and Reliability",
+    "tags": [
+      "relay",
+      "packets",
+      "short-answer"
+    ]
+  },
+  {
+    "id": "relay-csn-4",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "A hospital network connects each server to at least three other servers. Explain how that increases fault tolerance and identify the design principle.",
+    "correctAnswer": "It increases fault tolerance through redundancy. If one server or connection fails, data can still travel along alternate paths so the overall network keeps working.",
+    "acceptableAnswers": [
+      "redundancy",
+      "alternate path",
+      "fault tolerance",
+      "no single point of failure"
+    ],
+    "explanation": "Redundancy creates backup paths, which helps the network continue operating after partial failures.",
+    "commonMistake": "A common mistake is to describe redundancy only as a speed improvement instead of a reliability feature.",
+    "studyGuideReference": "CSN > Fault Tolerance and Scale",
+    "tags": [
+      "relay",
+      "redundancy",
+      "fault-tolerance",
+      "short-answer"
+    ]
+  },
+  {
+    "id": "relay-ioc-1",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "easy",
+    "questionType": "multiple-choice",
+    "prompt": "A user receives an email that appears to be from a bank and is sent to a fake website that asks for a password. What type of attack is this?",
+    "choices": [
+      "A. Malware injection",
+      "B. Phishing",
+      "C. Denial of service",
+      "D. SQL injection"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Phishing uses deception and impersonation to trick people into giving up sensitive information.",
+    "commonMistake": "Students sometimes pick malware because the site is fake, but the main attack is social engineering.",
+    "studyGuideReference": "IOC > Privacy and Security",
+    "tags": [
+      "relay",
+      "phishing",
+      "mc"
+    ]
+  },
+  {
+    "id": "relay-ioc-2",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "A website uses public key encryption. Explain one advantage of public key encryption over symmetric encryption for online communication.",
+    "correctAnswer": "Public key encryption avoids the problem of sharing a secret key in advance. Anyone can use the public key to encrypt, but only the private key can decrypt.",
+    "acceptableAnswers": [
+      "public key",
+      "private key",
+      "no shared secret",
+      "key exchange problem"
+    ],
+    "explanation": "Public key encryption solves the challenge of safely distributing a secret before secure communication starts.",
+    "commonMistake": "Students often incorrectly say the private key is shared with everyone.",
+    "studyGuideReference": "IOC > Encryption",
+    "tags": [
+      "relay",
+      "encryption",
+      "public-key",
+      "short-answer"
+    ]
+  },
+  {
+    "id": "relay-ioc-3",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "medium",
+    "questionType": "scenario",
+    "prompt": "A city uses sensors and real-time data to adjust traffic lights and reduce commute time by 20%. Describe one intended benefit and one possible unintended negative consequence.",
+    "correctAnswer": "One intended benefit is reduced congestion or fuel use. One unintended negative consequence is privacy concerns, unequal impact, or vulnerability to system failure or cyberattack.",
+    "acceptableAnswers": [
+      "benefit",
+      "reduced commute",
+      "privacy",
+      "cyberattack",
+      "side effect",
+      "inequality"
+    ],
+    "explanation": "AP responses are strongest when they name both a specific benefit and a specific harm for a stakeholder.",
+    "commonMistake": "Students often stay vague by saying only 'it helps people' or 'it could be bad.'",
+    "studyGuideReference": "IOC > Ownership, Ethics, and Impact",
+    "tags": [
+      "relay",
+      "innovation",
+      "scenario",
+      "impact"
+    ]
+  },
+  {
+    "id": "relay-ioc-4",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "hard",
+    "questionType": "short-answer",
+    "prompt": "A college admissions algorithm trained on ten years of past decisions rejects qualified applicants from certain zip codes more often. Identify the likely cause of the bias and explain one harm.",
+    "correctAnswer": "The likely cause is biased historical training data, which taught the model to repeat past unfair patterns. One harm is that qualified students are unfairly denied opportunities and existing inequities are reinforced.",
+    "acceptableAnswers": [
+      "biased training data",
+      "historical bias",
+      "unfair denial",
+      "inequity",
+      "algorithmic bias"
+    ],
+    "explanation": "Models can reproduce historical discrimination even without an explicit rule targeting a group.",
+    "commonMistake": "A common mistake is saying the computer cannot be biased because it is objective.",
+    "studyGuideReference": "IOC > Ownership, Ethics, and Impact",
+    "tags": [
+      "relay",
+      "bias",
+      "algorithmic-bias",
+      "short-answer"
+    ]
+  },
+  {
+    "id": "crd-pr-1",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "A team redesigns an app after user interviews reveal that people cannot find the submit button. Which development practice is being used?",
+    "choices": [
+      "A. Packet switching",
+      "B. Iterative development using feedback",
+      "C. Binary search",
+      "D. Lossless compression"
+    ],
+    "correctAnswer": "B",
+    "explanation": "The design is being improved through repeated feedback and revision.",
+    "commonMistake": "Students sometimes focus on the word 'button' and look for interface code instead of the development process.",
+    "studyGuideReference": "CRD > Development Process",
+    "tags": [
+      "practice",
+      "iteration",
+      "feedback"
+    ]
+  },
+  {
+    "id": "crd-pr-2",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "A program responds when a timer fires every second and updates a countdown. Which style best describes this behavior?",
+    "choices": [
+      "A. Sequential-only programming",
+      "B. Event-driven programming",
+      "C. Data compression",
+      "D. Binary representation"
+    ],
+    "correctAnswer": "B",
+    "explanation": "The countdown logic runs because an event occurs, not because the whole program restarts.",
+    "commonMistake": "Students may think anything that repeats is just a loop, but here the event triggers each update.",
+    "studyGuideReference": "CRD > Documentation, Libraries, and APIs",
+    "tags": [
+      "practice",
+      "event-driven"
+    ]
+  },
+  {
+    "id": "crd-pr-3",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A student says, 'The purpose of this weather app is to use an API call, parse JSON, and assign variables.' What is wrong with that response?",
+    "choices": [
+      "A. It describes implementation details instead of the app's purpose",
+      "B. It forgets to mention packets",
+      "C. It confuses TCP and UDP",
+      "D. It is too short to be valid"
+    ],
+    "correctAnswer": "A",
+    "explanation": "Program purpose should explain what the app accomplishes for the user, not list internal implementation steps.",
+    "commonMistake": "AP questions often separate purpose from implementation.",
+    "studyGuideReference": "CRD > Program Purpose, Inputs, and Outputs",
+    "tags": [
+      "practice",
+      "purpose"
+    ]
+  },
+  {
+    "id": "crd-pr-4",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "vocabulary",
+    "prompt": "In one or two sentences, explain the difference between comments and code.",
+    "correctAnswer": "Code is executed by the computer; comments are for humans and explain or document the code.",
+    "acceptableAnswers": [
+      "code executes",
+      "comments explain",
+      "for humans"
+    ],
+    "explanation": "Comments support readability and collaboration, but they do not change program behavior.",
+    "commonMistake": "Students sometimes think a comment can fix a bug.",
+    "studyGuideReference": "CRD > Documentation, Libraries, and APIs",
+    "tags": [
+      "practice",
+      "comments",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "crd-pr-5",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A function prints the correct message to the screen but returns the wrong numeric value to the caller. Which statement is true?",
+    "choices": [
+      "A. Printing and returning are the same, so the function is correct",
+      "B. The function may still contain a logic error because displayed output and returned data are different",
+      "C. This must be a syntax error",
+      "D. This proves the library is broken"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Functions can display one thing and return another, so the caller may still receive incorrect data.",
+    "commonMistake": "A common trap is to treat visible output as proof that the returned value is also correct.",
+    "studyGuideReference": "CRD > Program Purpose, Inputs, and Outputs",
+    "tags": [
+      "practice",
+      "output",
+      "return"
+    ]
+  },
+  {
+    "id": "crd-pr-6",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which choice is the best reason to use a library in a student project?",
+    "choices": [
+      "A. Libraries guarantee there will be no bugs",
+      "B. Libraries reduce the need to understand any code",
+      "C. Libraries provide reusable tested functionality so the programmer can focus on the app's unique goals",
+      "D. Libraries automatically improve internet speed"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Libraries help developers reuse work and save time, but they still need to understand how to use the library correctly.",
+    "commonMistake": "Students often overstate what libraries can guarantee.",
+    "studyGuideReference": "CRD > Documentation, Libraries, and APIs",
+    "tags": [
+      "practice",
+      "libraries"
+    ]
+  },
+  {
+    "id": "crd-pr-7",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "A program runs without crashing, but the score shown is always 5 points too high. What kind of error is this and why?",
+    "correctAnswer": "It is a logic error because the program runs, but the algorithm or calculation is incorrect.",
+    "acceptableAnswers": [
+      "logic error",
+      "runs",
+      "wrong answer"
+    ],
+    "explanation": "Logic errors occur when the program executes but the steps do not produce the intended result.",
+    "commonMistake": "Students often call any wrong result a runtime error.",
+    "studyGuideReference": "CRD > Development Process",
+    "tags": [
+      "practice",
+      "logic-error"
+    ]
+  },
+  {
+    "id": "crd-pr-8",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which statement about user testing is most accurate?",
+    "choices": [
+      "A. If one user can complete the task, the design is finished",
+      "B. Testing only matters after the final version is released",
+      "C. User testing can reveal design problems that the programmers did not notice",
+      "D. Testing is only for finding syntax errors"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Users often struggle in ways the designer did not predict, which makes testing valuable during development.",
+    "commonMistake": "Testing is broader than checking for syntax issues.",
+    "studyGuideReference": "CRD > Development Process",
+    "tags": [
+      "practice",
+      "testing"
+    ]
+  },
+  {
+    "id": "crd-pr-9",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A student writes a procedure with no parameters and copies it five times with different hard-coded values. Which design improvement best shows abstraction?",
+    "choices": [
+      "A. Add more comments above each copy",
+      "B. Convert the repeated code into one procedure with parameters",
+      "C. Replace the procedure with a screenshot",
+      "D. Add a new global variable for each copy"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Parameters let the same procedure be reused with different inputs, which is a classic abstraction improvement.",
+    "commonMistake": "Students often improve readability without actually reducing repeated logic.",
+    "studyGuideReference": "CRD > Documentation, Libraries, and APIs",
+    "tags": [
+      "practice",
+      "abstraction"
+    ]
+  },
+  {
+    "id": "crd-pr-10",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "Why is a program specification helpful before writing a large project?",
+    "correctAnswer": "A specification clarifies the expected inputs, outputs, and behavior so the team can design and test against a shared goal.",
+    "acceptableAnswers": [
+      "inputs",
+      "outputs",
+      "expected behavior",
+      "shared goal",
+      "testing"
+    ],
+    "explanation": "Specifications support planning, implementation, and evaluation.",
+    "commonMistake": "A common mistake is thinking specs only matter after the program is complete.",
+    "studyGuideReference": "CRD > Program Purpose, Inputs, and Outputs",
+    "tags": [
+      "practice",
+      "specification"
+    ]
+  },
+  {
+    "id": "crd-pr-11",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "A program takes sensor data and sends an alert when the value crosses a threshold. Which statement identifies the input?",
+    "choices": [
+      "A. The threshold comparison code",
+      "B. The alert message",
+      "C. The incoming sensor reading",
+      "D. The if statement"
+    ],
+    "correctAnswer": "C",
+    "explanation": "The sensor reading is the data entering the program.",
+    "commonMistake": "Implementation details are not the input source.",
+    "studyGuideReference": "CRD > Program Purpose, Inputs, and Outputs",
+    "tags": [
+      "practice",
+      "input"
+    ]
+  },
+  {
+    "id": "crd-pr-12",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "hard",
+    "questionType": "short-answer",
+    "prompt": "A teammate says an API call returned incomplete data, so the app should never trust APIs again. Give a better engineering response.",
+    "correctAnswer": "The team should validate and handle API responses with error checking, because APIs are useful but external data still needs testing and fallback behavior.",
+    "acceptableAnswers": [
+      "validate",
+      "error checking",
+      "fallback",
+      "test api response"
+    ],
+    "explanation": "Good engineering adds validation rather than assuming every external service is always perfect or always useless.",
+    "commonMistake": "Students often swing from overtrusting APIs to rejecting them completely.",
+    "studyGuideReference": "CRD > Documentation, Libraries, and APIs",
+    "tags": [
+      "practice",
+      "api",
+      "validation"
+    ]
+  },
+  {
+    "id": "crd-pr-13",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which situation is most likely to produce a runtime error?",
+    "choices": [
+      "A. Missing quotation mark in code",
+      "B. Accessing a value from an undefined variable while the program is running",
+      "C. Returning the wrong total",
+      "D. Writing a confusing comment"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Using undefined data while the program executes can crash or halt the program at runtime.",
+    "commonMistake": "A missing quotation mark is usually a syntax error detected earlier.",
+    "studyGuideReference": "CRD > Development Process",
+    "tags": [
+      "practice",
+      "runtime-error"
+    ]
+  },
+  {
+    "id": "crd-pr-14",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A student rewrites a large block of code into several named functions and adds comments describing each one. What is the biggest benefit?",
+    "choices": [
+      "A. The algorithm automatically becomes faster",
+      "B. The program becomes easier to understand, test, and maintain",
+      "C. The program no longer needs input",
+      "D. The program becomes lossless"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Modular code and documentation mainly improve readability, maintenance, and targeted testing.",
+    "commonMistake": "Students may assume any refactor improves efficiency when it may instead improve clarity.",
+    "studyGuideReference": "CRD > Documentation, Libraries, and APIs",
+    "tags": [
+      "practice",
+      "modularity"
+    ]
+  },
+  {
+    "id": "crd-pr-15",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "Why is a screenshot of program output not enough to prove a program is correct?",
+    "correctAnswer": "A screenshot shows one moment, but correctness must be supported by testing with multiple cases, including edge cases and unexpected input.",
+    "acceptableAnswers": [
+      "one case",
+      "multiple tests",
+      "edge cases",
+      "unexpected input"
+    ],
+    "explanation": "Reliable testing requires more evidence than one successful example.",
+    "commonMistake": "Students often confuse an example run with proof of general correctness.",
+    "studyGuideReference": "CRD > Development Process",
+    "tags": [
+      "practice",
+      "testing",
+      "evidence"
+    ]
+  },
+  {
+    "id": "dat-pr-1",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "How many distinct values can be represented with 6 bits?",
+    "choices": [
+      "A. 6",
+      "B. 12",
+      "C. 32",
+      "D. 64"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Six bits represent 2^6 values, which is 64.",
+    "commonMistake": "Students often confuse the number of bits with the number of values.",
+    "studyGuideReference": "DAT > Binary, Bits, Bytes, and Limits",
+    "tags": [
+      "practice",
+      "bits"
+    ]
+  },
+  {
+    "id": "dat-pr-2",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A sensor stores temperature in 5 unsigned bits. What is the largest exact value it can represent?",
+    "choices": [
+      "A. 5",
+      "B. 16",
+      "C. 31",
+      "D. 32"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Unsigned 5-bit values range from 0 to 31 inclusive.",
+    "commonMistake": "A common mistake is to answer 32 because 2^5 = 32 possible values, but the maximum value is one less.",
+    "studyGuideReference": "DAT > Binary, Bits, Bytes, and Limits",
+    "tags": [
+      "practice",
+      "overflow"
+    ]
+  },
+  {
+    "id": "dat-pr-3",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "medium",
+    "questionType": "vocabulary",
+    "prompt": "What is round-off error, and why does it matter in computations?",
+    "correctAnswer": "Round-off error is the small difference created when a value cannot be represented exactly with limited precision, and it can make repeated calculations drift from the exact value.",
+    "acceptableAnswers": [
+      "limited precision",
+      "not exact",
+      "small difference",
+      "drift"
+    ],
+    "explanation": "Computers often approximate real numbers, which can affect totals or comparisons.",
+    "commonMistake": "Students sometimes think all decimal values store perfectly.",
+    "studyGuideReference": "DAT > Binary, Bits, Bytes, and Limits",
+    "tags": [
+      "practice",
+      "round-off"
+    ]
+  },
+  {
+    "id": "dat-pr-4",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Why was Unicode created when ASCII already existed?",
+    "choices": [
+      "A. To make images load faster",
+      "B. To support a much larger set of characters and symbols",
+      "C. To replace all compression methods",
+      "D. To eliminate binary"
+    ],
+    "correctAnswer": "B",
+    "explanation": "ASCII is limited, while Unicode can represent many more writing systems and symbols.",
+    "commonMistake": "Students sometimes think Unicode is only for emoji.",
+    "studyGuideReference": "DAT > Text, Images, and Compression",
+    "tags": [
+      "practice",
+      "unicode"
+    ]
+  },
+  {
+    "id": "dat-pr-5",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "An image editor increases the number of bits used per pixel but keeps the number of pixels the same. What definitely increases?",
+    "choices": [
+      "A. The image width",
+      "B. The number of possible colors per pixel",
+      "C. The number of network packets required by TCP",
+      "D. The correlation in the image"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Color depth changes how many color values each pixel can represent, not the width or height of the image.",
+    "commonMistake": "Resolution and color depth are different properties.",
+    "studyGuideReference": "DAT > Text, Images, and Compression",
+    "tags": [
+      "practice",
+      "rgb",
+      "pixels"
+    ]
+  },
+  {
+    "id": "dat-pr-6",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which file type is the best match for a situation where exact reconstruction matters most?",
+    "choices": [
+      "A. A JPG of a photograph",
+      "B. An MP3 music file",
+      "C. A ZIP archive of source code",
+      "D. A low-quality streaming preview"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Source code should usually be reconstructed exactly, so lossless compression is preferred.",
+    "commonMistake": "Students often choose media formats because they are familiar, but the question is about exact reconstruction.",
+    "studyGuideReference": "DAT > Text, Images, and Compression",
+    "tags": [
+      "practice",
+      "lossless"
+    ]
+  },
+  {
+    "id": "dat-pr-7",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "hard",
+    "questionType": "scenario",
+    "prompt": "A school dashboard compares test scores across classes, but one class has many missing entries because students were absent. Why is that important before making conclusions?",
+    "correctAnswer": "Missing data can bias the comparison because the dataset may no longer represent the whole class fairly, so conclusions about average performance could be misleading.",
+    "acceptableAnswers": [
+      "missing data",
+      "bias",
+      "not representative",
+      "misleading"
+    ],
+    "explanation": "Before interpreting a dataset, ask who or what is missing and how that changes the picture.",
+    "commonMistake": "Students sometimes treat missing data as harmless blank space.",
+    "studyGuideReference": "DAT > Data Analysis",
+    "tags": [
+      "practice",
+      "missing-data"
+    ]
+  },
+  {
+    "id": "dat-pr-8",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A scatter plot shows a strong positive correlation between hours studied and quiz scores. Which claim is safest?",
+    "choices": [
+      "A. Studying more guarantees a higher score",
+      "B. The graph proves hours studied directly causes every score difference",
+      "C. The variables are associated, but other factors may also affect quiz scores",
+      "D. The graph is invalid because two variables cannot be compared"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Correlation supports association, but many factors may contribute to performance.",
+    "commonMistake": "The trap is overstating the evidence as absolute causation.",
+    "studyGuideReference": "DAT > Data Analysis",
+    "tags": [
+      "practice",
+      "correlation"
+    ]
+  },
+  {
+    "id": "dat-pr-9",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which action is most clearly part of data cleaning?",
+    "choices": [
+      "A. Changing the exam weight for a category",
+      "B. Removing duplicate rows before analysis",
+      "C. Making the graph background prettier",
+      "D. Encrypting the whole spreadsheet"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Removing duplicate or invalid rows is a core data-cleaning task.",
+    "commonMistake": "Students sometimes confuse visual design with data preparation.",
+    "studyGuideReference": "DAT > Data Analysis",
+    "tags": [
+      "practice",
+      "data-cleaning"
+    ]
+  },
+  {
+    "id": "dat-pr-10",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "Why can a larger dataset still produce biased conclusions?",
+    "correctAnswer": "A larger dataset can still be biased if it is collected unfairly, omits important groups, or reflects past biased decisions.",
+    "acceptableAnswers": [
+      "collected unfairly",
+      "missing groups",
+      "historical bias",
+      "more data not enough"
+    ],
+    "explanation": "Quantity does not automatically fix skewed sampling or biased labels.",
+    "commonMistake": "A common trap is believing size alone guarantees fairness.",
+    "studyGuideReference": "DAT > Data Analysis",
+    "tags": [
+      "practice",
+      "bias"
+    ]
+  },
+  {
+    "id": "dat-pr-11",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "A video platform chooses a lossy compression format for streaming. What is the main reason?",
+    "choices": [
+      "A. Lossy compression guarantees perfect quality",
+      "B. Lossy compression can greatly reduce file size, which helps transmission and storage",
+      "C. Lossy compression eliminates the need for packets",
+      "D. Lossy compression only works on text"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Streaming services often trade a small quality loss for faster delivery and lower bandwidth use.",
+    "commonMistake": "Students may think lossy always means unusable, but it is a deliberate tradeoff.",
+    "studyGuideReference": "DAT > Text, Images, and Compression",
+    "tags": [
+      "practice",
+      "lossy"
+    ]
+  },
+  {
+    "id": "dat-pr-12",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A dataset records student height in centimeters, but one chart labels the axis in inches without converting values. What is the biggest problem?",
+    "choices": [
+      "A. The data is encrypted",
+      "B. The visualization may lead viewers to incorrect conclusions because the labels are misleading",
+      "C. The dataset has too many rows",
+      "D. The values become binary"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Mislabeling units turns a visualization into misinformation even if the underlying numbers were collected correctly.",
+    "commonMistake": "Students often focus only on data collection and forget that presentation can also mislead.",
+    "studyGuideReference": "DAT > Data Analysis",
+    "tags": [
+      "practice",
+      "visualization"
+    ]
+  },
+  {
+    "id": "dat-pr-13",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "hard",
+    "questionType": "scenario",
+    "prompt": "A machine-learning model predicts scholarship eligibility using past award records. What is one reason to audit the training data before deploying the model?",
+    "correctAnswer": "Past records may reflect biased human decisions, so the model could learn unfair patterns and repeat them at scale.",
+    "acceptableAnswers": [
+      "biased historical data",
+      "repeat unfair patterns",
+      "audit training data"
+    ],
+    "explanation": "Training data shapes the model's behavior, so fairness depends on more than the code alone.",
+    "commonMistake": "Students often assume the model becomes neutral because math is involved.",
+    "studyGuideReference": "DAT > Data Analysis",
+    "tags": [
+      "practice",
+      "ml",
+      "bias"
+    ]
+  },
+  {
+    "id": "dat-pr-14",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "If 8 bits can store 256 values, how many values can 10 bits store?",
+    "choices": [
+      "A. 512",
+      "B. 1000",
+      "C. 1024",
+      "D. 2048"
+    ],
+    "correctAnswer": "C",
+    "explanation": "2^10 = 1024.",
+    "commonMistake": "The trap is to multiply 10 by 100 or copy the nearest familiar number.",
+    "studyGuideReference": "DAT > Binary, Bits, Bytes, and Limits",
+    "tags": [
+      "practice",
+      "powers-of-two"
+    ]
+  },
+  {
+    "id": "dat-pr-15",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "Give one reason a median can be more useful than a mean when a dataset contains extreme outliers.",
+    "correctAnswer": "The median is less affected by extreme outliers, so it can better represent a typical value when one or two values are unusually large or small.",
+    "acceptableAnswers": [
+      "less affected by outliers",
+      "typical value",
+      "extreme values"
+    ],
+    "explanation": "Outliers can pull the mean far from the center of most data points.",
+    "commonMistake": "Students often calculate the average without asking whether it is the most informative measure.",
+    "studyGuideReference": "DAT > Data Analysis",
+    "tags": [
+      "practice",
+      "statistics"
+    ]
+  },
+  {
+    "id": "aap-pr-1",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "In AP pseudocode, where is the first element of a list?",
+    "choices": [
+      "A. Index -1",
+      "B. Index 0",
+      "C. Index 1",
+      "D. It depends on the color depth"
+    ],
+    "correctAnswer": "C",
+    "explanation": "AP pseudocode uses 1-based indexing.",
+    "commonMistake": "Students frequently default to JavaScript or Python habits.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "practice",
+      "ap-pseudocode",
+      "indexing"
+    ]
+  },
+  {
+    "id": "aap-pr-2",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which statement about parameters and arguments is correct?",
+    "choices": [
+      "A. Parameters are the actual values passed in the call",
+      "B. Arguments are placeholder names in the function definition",
+      "C. Parameters are placeholders in the definition, and arguments are the actual values in the call",
+      "D. They always mean exactly the same thing"
+    ],
+    "correctAnswer": "C",
+    "explanation": "The function definition names parameters; the function call supplies arguments.",
+    "commonMistake": "Students often swap the two terms because both involve inputs.",
+    "studyGuideReference": "AAP > Functions and Abstraction",
+    "tags": [
+      "practice",
+      "parameters",
+      "arguments"
+    ]
+  },
+  {
+    "id": "aap-pr-3",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A loop runs from i = 0 while i < list.length. Which claim is true?",
+    "choices": [
+      "A. The loop skips the first element",
+      "B. The loop visits every valid JavaScript index exactly once",
+      "C. The loop goes one element too far",
+      "D. The loop only works in AP pseudocode"
+    ],
+    "correctAnswer": "B",
+    "explanation": "For a JavaScript list, valid indices run from 0 to length - 1, so the loop visits each exactly once.",
+    "commonMistake": "Students sometimes think length itself is a valid last index.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "practice",
+      "loops",
+      "length"
+    ]
+  },
+  {
+    "id": "aap-pr-4",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "Why does binary search require a sorted list?",
+    "correctAnswer": "Binary search decides whether to keep the left half or right half based on order, so without sorting it cannot safely discard half the list.",
+    "acceptableAnswers": [
+      "sorted",
+      "discard half",
+      "order"
+    ],
+    "explanation": "The efficiency of binary search comes from using ordering information to eliminate possibilities.",
+    "commonMistake": "Students often remember the speed but forget the precondition.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "practice",
+      "binary-search"
+    ]
+  },
+  {
+    "id": "aap-pr-5",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "code-trace",
+    "prompt": "What is printed?",
+    "codeSnippet": "var x = 4;\nif (x % 2 === 0) {\n  x = x + 3;\n}\nconsole.log(x);",
+    "correctAnswer": "7",
+    "acceptableAnswers": [
+      "7"
+    ],
+    "explanation": "Because 4 is even, the conditional runs and adds 3, so x becomes 7.",
+    "commonMistake": "A common mistake is to forget the variable changes before it is printed.",
+    "studyGuideReference": "AAP > Variables, Conditionals, and Boolean Logic",
+    "tags": [
+      "practice",
+      "code-trace",
+      "conditionals"
+    ],
+    "traceTable": [
+      {
+        "step": "Start",
+        "variables": "x = 4",
+        "result": "Initial value"
+      },
+      {
+        "step": "Condition",
+        "variables": "4 % 2 === 0",
+        "result": "true"
+      },
+      {
+        "step": "Update",
+        "variables": "x = x + 3",
+        "result": "x becomes 7"
+      },
+      {
+        "step": "Print",
+        "variables": "x = 7",
+        "result": "console.log prints 7"
+      }
+    ]
+  },
+  {
+    "id": "aap-pr-6",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which statement best describes procedural abstraction?",
+    "choices": [
+      "A. It stores colors with fewer bits",
+      "B. It hides implementation details behind a reusable procedure interface",
+      "C. It guarantees faster runtime",
+      "D. It removes the need for variables"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Abstraction helps programmers use a process without repeating or re-understanding every step each time.",
+    "commonMistake": "Students sometimes talk only about 'making code shorter' instead of what details are hidden.",
+    "studyGuideReference": "AAP > Functions and Abstraction",
+    "tags": [
+      "practice",
+      "abstraction"
+    ]
+  },
+  {
+    "id": "aap-pr-7",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "Which algorithm is usually more efficient for finding whether a target appears in an unsorted list of 5,000 items?",
+    "choices": [
+      "A. Binary search",
+      "B. Linear search",
+      "C. DNS lookup",
+      "D. Public key encryption"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Binary search requires sorted order, so on an unsorted list the correct choice is linear search.",
+    "commonMistake": "The trap is thinking binary search is always better no matter the data conditions.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "practice",
+      "search"
+    ]
+  },
+  {
+    "id": "aap-pr-8",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "What is the difference between a function that returns a value and one that only displays a value?",
+    "correctAnswer": "A function that returns a value sends data back to the caller so it can be reused later, while a display-only function merely shows information to the user.",
+    "acceptableAnswers": [
+      "return to caller",
+      "display only",
+      "reuse"
+    ],
+    "explanation": "Returning supports composition and later computation; display alone does not.",
+    "commonMistake": "Students often think printing and returning are interchangeable.",
+    "studyGuideReference": "AAP > Functions and Abstraction",
+    "tags": [
+      "practice",
+      "return-value"
+    ]
+  },
+  {
+    "id": "aap-pr-9",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "code-trace",
+    "prompt": "After the code runs, what is the value of count?",
+    "codeSnippet": "var count = 0;\nvar scores = [88, 91, 74, 91];\nfor (var i = 0; i < scores.length; i++) {\n  if (scores[i] >= 90) {\n    count++;\n  }\n}",
+    "correctAnswer": "2",
+    "acceptableAnswers": [
+      "2"
+    ],
+    "explanation": "Only the two scores of 91 meet the condition, so count increases twice.",
+    "commonMistake": "Students sometimes count the number of iterations instead of the number of times the condition is true.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "practice",
+      "code-trace",
+      "traversal"
+    ],
+    "traceTable": [
+      {
+        "step": "Start",
+        "variables": "count = 0",
+        "result": "Initial count"
+      },
+      {
+        "step": "88",
+        "variables": "88 >= 90",
+        "result": "false -> count stays 0"
+      },
+      {
+        "step": "91",
+        "variables": "91 >= 90",
+        "result": "true -> count becomes 1"
+      },
+      {
+        "step": "74",
+        "variables": "74 >= 90",
+        "result": "false -> count stays 1"
+      },
+      {
+        "step": "91",
+        "variables": "91 >= 90",
+        "result": "true -> count becomes 2"
+      }
+    ]
+  },
+  {
+    "id": "aap-pr-10",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A list has 1,000 items. Which statement about worst-case search comparisons is correct?",
+    "choices": [
+      "A. Linear search always uses exactly 10 comparisons",
+      "B. Binary search on a sorted list may take about 10 comparisons; linear search may take up to 1,000",
+      "C. Binary search on any list always takes 1 comparison",
+      "D. Both methods always take the same number of comparisons"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Binary search is logarithmic on sorted data, while linear search may inspect every item.",
+    "commonMistake": "Students often know the vocabulary but cannot connect it to scale.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "practice",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "aap-pr-11",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "scenario",
+    "prompt": "A student writes the same three lines of code in six different places to calculate shipping. What is the best structural improvement and why?",
+    "correctAnswer": "Move the repeated logic into one function or procedure so it can be reused and updated in one place.",
+    "acceptableAnswers": [
+      "function",
+      "procedure",
+      "reuse",
+      "update one place"
+    ],
+    "explanation": "Abstraction reduces duplication and makes maintenance easier.",
+    "commonMistake": "A common mistake is adding comments to repeated code instead of removing the repetition.",
+    "studyGuideReference": "AAP > Functions and Abstraction",
+    "tags": [
+      "practice",
+      "reuse"
+    ]
+  },
+  {
+    "id": "aap-pr-12",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which condition is true only when score is at least 70 and absent is false?",
+    "choices": [
+      "A. score >= 70 OR absent === false",
+      "B. score >= 70 AND absent === false",
+      "C. score < 70 AND absent === false",
+      "D. score >= 70 OR absent === true"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Both requirements must hold, so AND is needed.",
+    "commonMistake": "The AP trap is to ignore one of the two constraints.",
+    "studyGuideReference": "AAP > Variables, Conditionals, and Boolean Logic",
+    "tags": [
+      "practice",
+      "boolean"
+    ]
+  },
+  {
+    "id": "aap-pr-13",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "hard",
+    "questionType": "short-answer",
+    "prompt": "Why is an off-by-one error common when traversing a list?",
+    "correctAnswer": "Because the programmer may start at the wrong index or stop at the wrong boundary, causing the loop to skip an element or go past the end.",
+    "acceptableAnswers": [
+      "wrong index",
+      "wrong boundary",
+      "skip",
+      "past end"
+    ],
+    "explanation": "Loop boundaries are easy to misread, especially when switching between 0-based and 1-based systems.",
+    "commonMistake": "Students often focus on the body of the loop and ignore the header.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "practice",
+      "off-by-one"
+    ]
+  },
+  {
+    "id": "aap-pr-14",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "A function definition has parameters length and width. A call is area(5, 8). Which values are arguments?",
+    "choices": [
+      "A. length and width",
+      "B. area",
+      "C. 5 and 8",
+      "D. The return value"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Arguments are the actual values supplied in the call.",
+    "commonMistake": "This is the classic parameters-versus-arguments trap.",
+    "studyGuideReference": "AAP > Functions and Abstraction",
+    "tags": [
+      "practice",
+      "arguments"
+    ]
+  },
+  {
+    "id": "aap-pr-15",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "hard",
+    "questionType": "code-trace",
+    "prompt": "What is the final value of result?",
+    "codeSnippet": "var result = 1;\nfor (var i = 1; i <= 3; i++) {\n  result = result * 2;\n}",
+    "correctAnswer": "8",
+    "acceptableAnswers": [
+      "8"
+    ],
+    "explanation": "The multiplication happens three times: 1 -> 2 -> 4 -> 8.",
+    "commonMistake": "Students sometimes think the loop runs only while i < 3 and forget that <= includes 3.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "practice",
+      "code-trace",
+      "loop-boundary"
+    ],
+    "traceTable": [
+      {
+        "step": "Start",
+        "variables": "result = 1",
+        "result": "Initial value"
+      },
+      {
+        "step": "i = 1",
+        "variables": "result = 1 * 2",
+        "result": "result becomes 2"
+      },
+      {
+        "step": "i = 2",
+        "variables": "result = 2 * 2",
+        "result": "result becomes 4"
+      },
+      {
+        "step": "i = 3",
+        "variables": "result = 4 * 2",
+        "result": "result becomes 8"
+      }
+    ]
+  },
+  {
+    "id": "csn-pr-1",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which protocol is primarily responsible for transferring web pages once the destination server has been located?",
+    "choices": [
+      "A. DNS",
+      "B. HTTP",
+      "C. IP address",
+      "D. RGB"
+    ],
+    "correctAnswer": "B",
+    "explanation": "HTTP handles the request and transfer of web resources after DNS helps locate the server.",
+    "commonMistake": "Students often confuse finding the server with requesting the resource.",
+    "studyGuideReference": "CSN > Packets and Reliability",
+    "tags": [
+      "practice",
+      "http"
+    ]
+  },
+  {
+    "id": "csn-pr-2",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "What is the main job of DNS?",
+    "choices": [
+      "A. Encrypt packets",
+      "B. Break files into packets",
+      "C. Translate domain names into IP addresses",
+      "D. Detect logic errors"
+    ],
+    "correctAnswer": "C",
+    "explanation": "DNS helps a device find the numeric destination for a domain name.",
+    "commonMistake": "A common AP trap is mixing up DNS with HTTP or IP itself.",
+    "studyGuideReference": "CSN > Networks and Addressing",
+    "tags": [
+      "practice",
+      "dns"
+    ]
+  },
+  {
+    "id": "csn-pr-3",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A video call can tolerate a missing frame better than a two-second delay. Which transport protocol is usually the better fit?",
+    "choices": [
+      "A. TCP because waiting for retransmission is always best",
+      "B. UDP because low latency matters more than perfect delivery",
+      "C. DNS because names matter",
+      "D. IP because it guarantees order"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Real-time media often prefers speed and can tolerate occasional loss.",
+    "commonMistake": "Students may think 'reliable' always means better for every application.",
+    "studyGuideReference": "CSN > Packets and Reliability",
+    "tags": [
+      "practice",
+      "udp",
+      "latency"
+    ]
+  },
+  {
+    "id": "csn-pr-4",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "Why does packet switching help the Internet scale to many users at the same time?",
+    "correctAnswer": "Packets from different messages can share network paths and be interleaved, so the network can handle many simultaneous communications more flexibly.",
+    "acceptableAnswers": [
+      "interleaved",
+      "share paths",
+      "many communications"
+    ],
+    "explanation": "Packet switching supports efficient sharing of network resources.",
+    "commonMistake": "Students often mention only speed instead of shared use of the network.",
+    "studyGuideReference": "CSN > Packets and Reliability",
+    "tags": [
+      "practice",
+      "packet-switching"
+    ]
+  },
+  {
+    "id": "csn-pr-5",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "Which statement about redundancy is most accurate?",
+    "choices": [
+      "A. Redundancy guarantees the shortest path every time",
+      "B. Redundancy means there are extra components or routes so failures do not stop the whole system",
+      "C. Redundancy is another name for encryption",
+      "D. Redundancy only matters for small home networks"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Redundancy is about resilience through backup paths or components.",
+    "commonMistake": "The AP trap is to equate redundancy with speed rather than reliability.",
+    "studyGuideReference": "CSN > Fault Tolerance and Scale",
+    "tags": [
+      "practice",
+      "redundancy"
+    ]
+  },
+  {
+    "id": "csn-pr-6",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Why is HTTPS preferred over HTTP for logging into a website?",
+    "choices": [
+      "A. HTTPS uses more colors per pixel",
+      "B. HTTPS helps protect data in transit through encryption",
+      "C. HTTPS replaces the need for passwords",
+      "D. HTTPS turns domain names into IP addresses"
+    ],
+    "correctAnswer": "B",
+    "explanation": "HTTPS secures web traffic in transit, reducing the risk of eavesdropping or tampering.",
+    "commonMistake": "Students often assign the DNS job to HTTPS or vice versa.",
+    "studyGuideReference": "CSN > Packets and Reliability",
+    "tags": [
+      "practice",
+      "https"
+    ]
+  },
+  {
+    "id": "csn-pr-7",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "hard",
+    "questionType": "scenario",
+    "prompt": "A school network has only one path from classrooms to the server room. What risk does this create?",
+    "correctAnswer": "It creates a single point of failure, so if that path breaks the classrooms may lose access entirely.",
+    "acceptableAnswers": [
+      "single point of failure",
+      "one path breaks",
+      "lose access"
+    ],
+    "explanation": "Without redundancy, one failure can disconnect users from the service.",
+    "commonMistake": "Students sometimes say only 'it gets slower' instead of naming the failure risk.",
+    "studyGuideReference": "CSN > Fault Tolerance and Scale",
+    "tags": [
+      "practice",
+      "fault-tolerance"
+    ]
+  },
+  {
+    "id": "csn-pr-8",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which sequence best matches loading a webpage?",
+    "choices": [
+      "A. HTTP finds the domain, then DNS encrypts it",
+      "B. DNS finds the IP, then HTTP/HTTPS requests the page content",
+      "C. UDP assigns the IP, then DNS stores the image",
+      "D. TCP invents the domain name"
+    ],
+    "correctAnswer": "B",
+    "explanation": "DNS resolves the name to an IP address; then HTTP or HTTPS requests the actual resource.",
+    "commonMistake": "Students often reverse the roles of DNS and HTTP.",
+    "studyGuideReference": "CSN > Networks and Addressing",
+    "tags": [
+      "practice",
+      "web"
+    ]
+  },
+  {
+    "id": "csn-pr-9",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "Why might different packets from the same message take different routes?",
+    "choices": [
+      "A. Packets always travel together in one bundle",
+      "B. Routers may choose available paths based on current network conditions",
+      "C. DNS forces all packets onto one line",
+      "D. Binary search rearranges them"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Packets can be routed dynamically depending on congestion, failures, or other network conditions.",
+    "commonMistake": "Students often picture the Internet as one fixed path.",
+    "studyGuideReference": "CSN > Packets and Reliability",
+    "tags": [
+      "practice",
+      "routing"
+    ]
+  },
+  {
+    "id": "csn-pr-10",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "medium",
+    "questionType": "vocabulary",
+    "prompt": "What does it mean for a network to be fault tolerant?",
+    "correctAnswer": "A fault-tolerant network keeps functioning even when some components or connections fail.",
+    "acceptableAnswers": [
+      "keeps functioning",
+      "component fails",
+      "connection fails"
+    ],
+    "explanation": "Fault tolerance means the system survives partial failure.",
+    "commonMistake": "A common mistake is defining it as never failing at all.",
+    "studyGuideReference": "CSN > Fault Tolerance and Scale",
+    "tags": [
+      "practice",
+      "fault-tolerant"
+    ]
+  },
+  {
+    "id": "csn-pr-11",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which protocol would you mention first if asked how devices on the Internet get unique numeric addresses?",
+    "choices": [
+      "A. IP",
+      "B. HTTP",
+      "C. RGB",
+      "D. JPEG"
+    ],
+    "correctAnswer": "A",
+    "explanation": "IP is the protocol layer associated with addressing devices using IP addresses.",
+    "commonMistake": "Students sometimes choose DNS because it is involved in naming, but the numeric address is part of IP.",
+    "studyGuideReference": "CSN > Networks and Addressing",
+    "tags": [
+      "practice",
+      "ip"
+    ]
+  },
+  {
+    "id": "csn-pr-12",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A distributed computing system divides a job across many machines. What is one likely advantage?",
+    "choices": [
+      "A. It removes the need for protocols",
+      "B. It can improve speed or scale by sharing work across multiple devices",
+      "C. It guarantees zero errors",
+      "D. It makes lists start at index 1"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Distributed systems can process more work or serve more users by using many devices.",
+    "commonMistake": "Students may assume distributed always means simpler, when it usually adds coordination complexity.",
+    "studyGuideReference": "CSN > Fault Tolerance and Scale",
+    "tags": [
+      "practice",
+      "distributed-computing"
+    ]
+  },
+  {
+    "id": "csn-pr-13",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "medium",
+    "questionType": "short-answer",
+    "prompt": "Why can HTTPS help protect users on public Wi-Fi?",
+    "correctAnswer": "HTTPS encrypts data in transit, making it much harder for others on the same network to read intercepted traffic.",
+    "acceptableAnswers": [
+      "encrypts",
+      "data in transit",
+      "harder to intercept"
+    ],
+    "explanation": "Public networks increase exposure, so transport security matters.",
+    "commonMistake": "Students sometimes think HTTPS protects against every cyber risk, not specifically data in transit.",
+    "studyGuideReference": "CSN > Packets and Reliability",
+    "tags": [
+      "practice",
+      "https",
+      "security"
+    ]
+  },
+  {
+    "id": "csn-pr-14",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "Which statement best captures the difference between an IP address and a domain name?",
+    "choices": [
+      "A. An IP address is a human-friendly alias, and a domain name is the numeric routing value",
+      "B. They are exactly the same thing",
+      "C. A domain name is human-friendly, while the IP address is the numeric network identifier",
+      "D. Only routers use domain names"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Domain names help people remember addresses; IP addresses are used for routing and addressing on the network.",
+    "commonMistake": "Students often swap the human-friendly and numeric roles.",
+    "studyGuideReference": "CSN > Networks and Addressing",
+    "tags": [
+      "practice",
+      "domain-name"
+    ]
+  },
+  {
+    "id": "csn-pr-15",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "When reliability matters more than delay, which transport protocol is usually preferred?",
+    "choices": [
+      "A. UDP",
+      "B. TCP",
+      "C. DNS",
+      "D. ASCII"
+    ],
+    "correctAnswer": "B",
+    "explanation": "TCP emphasizes reliable, ordered delivery with acknowledgments and retransmissions.",
+    "commonMistake": "The trap is assuming the protocol used in games is also best for file transfer.",
+    "studyGuideReference": "CSN > Packets and Reliability",
+    "tags": [
+      "practice",
+      "tcp"
+    ]
+  },
+  {
+    "id": "ioc-pr-1",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which example is strongest evidence of phishing?",
+    "choices": [
+      "A. A broken keyboard",
+      "B. An email that impersonates a trusted source and asks for login information on a fake site",
+      "C. A computer running slowly after a large download",
+      "D. A student forgetting a password"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Phishing relies on deception and impersonation to steal data.",
+    "commonMistake": "Students often label any cyber problem as malware.",
+    "studyGuideReference": "IOC > Privacy and Security",
+    "tags": [
+      "practice",
+      "phishing"
+    ]
+  },
+  {
+    "id": "ioc-pr-2",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which statement about personally identifiable information is most accurate?",
+    "choices": [
+      "A. PII only includes credit card numbers",
+      "B. PII is any information that can reasonably identify a specific person",
+      "C. PII never appears in school data",
+      "D. PII is always public"
+    ],
+    "correctAnswer": "B",
+    "explanation": "PII includes many data types that can identify a person directly or in combination.",
+    "commonMistake": "Students often define PII too narrowly.",
+    "studyGuideReference": "IOC > Privacy and Security",
+    "tags": [
+      "practice",
+      "pii"
+    ]
+  },
+  {
+    "id": "ioc-pr-3",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "hard",
+    "questionType": "short-answer",
+    "prompt": "Why is it incorrect to say public key encryption works because the private key is shared with everyone?",
+    "correctAnswer": "The private key is not shared. The public key is shared widely, and only the private key holder can decrypt messages encrypted with the public key.",
+    "acceptableAnswers": [
+      "private key not shared",
+      "public key shared",
+      "decrypt"
+    ],
+    "explanation": "The secrecy of the private key is the foundation of the system.",
+    "commonMistake": "This is one of the most common AP CSP security mix-ups.",
+    "studyGuideReference": "IOC > Encryption",
+    "tags": [
+      "practice",
+      "public-key"
+    ]
+  },
+  {
+    "id": "ioc-pr-4",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "Which situation best shows multi-factor authentication?",
+    "choices": [
+      "A. A password and a security question",
+      "B. Two different passwords",
+      "C. A password and a one-time code from a phone app",
+      "D. A username and password"
+    ],
+    "correctAnswer": "C",
+    "explanation": "A password is something you know; the phone code is something you have.",
+    "commonMistake": "Two pieces of knowledge are not two factors.",
+    "studyGuideReference": "IOC > Privacy and Security",
+    "tags": [
+      "practice",
+      "mfa"
+    ]
+  },
+  {
+    "id": "ioc-pr-5",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "What is a likely risk of keylogging malware?",
+    "choices": [
+      "A. It increases Wi-Fi speed",
+      "B. It silently records typed information such as passwords",
+      "C. It compresses files losslessly",
+      "D. It translates domain names"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Keyloggers capture keyboard input, which can expose credentials or personal messages.",
+    "commonMistake": "Students sometimes choose phishing because both can steal passwords, but the mechanism here is malware.",
+    "studyGuideReference": "IOC > Privacy and Security",
+    "tags": [
+      "practice",
+      "keylogging"
+    ]
+  },
+  {
+    "id": "ioc-pr-6",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "medium",
+    "questionType": "scenario",
+    "prompt": "A facial recognition system performs worse on some demographic groups than others. What is one likely cause?",
+    "correctAnswer": "The system may have been trained or tested on unbalanced data, so it learned patterns that work less well for underrepresented groups.",
+    "acceptableAnswers": [
+      "unbalanced data",
+      "underrepresented",
+      "biased training"
+    ],
+    "explanation": "Bias can appear when the data used to train or evaluate the system is not representative.",
+    "commonMistake": "Students often think more code alone fixes fairness problems.",
+    "studyGuideReference": "IOC > Ownership, Ethics, and Impact",
+    "tags": [
+      "practice",
+      "bias"
+    ]
+  },
+  {
+    "id": "ioc-pr-7",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which statement about open-source software is correct?",
+    "choices": [
+      "A. Open source means there are never license requirements",
+      "B. Open source means the source code is available under terms that allow use, inspection, and modification",
+      "C. Open source always costs money",
+      "D. Open source cannot be used in schools"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Open source is about code availability and licensing, not necessarily cost.",
+    "commonMistake": "A common trap is assuming open source means public domain.",
+    "studyGuideReference": "IOC > Ownership, Ethics, and Impact",
+    "tags": [
+      "practice",
+      "open-source"
+    ]
+  },
+  {
+    "id": "ioc-pr-8",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "A creator releases an image under a Creative Commons BY license. What must a student generally do to reuse it properly?",
+    "choices": [
+      "A. Delete the creator's name",
+      "B. Give attribution to the creator",
+      "C. Convert it to binary first",
+      "D. Encrypt it"
+    ],
+    "correctAnswer": "B",
+    "explanation": "CC BY requires attribution.",
+    "commonMistake": "Students sometimes think 'free online' means 'no credit needed.'",
+    "studyGuideReference": "IOC > Ownership, Ethics, and Impact",
+    "tags": [
+      "practice",
+      "creative-commons"
+    ]
+  },
+  {
+    "id": "ioc-pr-9",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "hard",
+    "questionType": "short-answer",
+    "prompt": "Give one specific benefit and one specific harm of collecting location data from student devices for school safety.",
+    "correctAnswer": "A benefit is faster response during emergencies. A harm is reduced privacy or possible misuse of sensitive movement data.",
+    "acceptableAnswers": [
+      "benefit",
+      "emergency",
+      "privacy",
+      "misuse",
+      "location"
+    ],
+    "explanation": "Strong AP answers identify stakeholders and concrete consequences.",
+    "commonMistake": "Students often answer too generally without naming how the data helps or harms.",
+    "studyGuideReference": "IOC > Ownership, Ethics, and Impact",
+    "tags": [
+      "practice",
+      "privacy",
+      "innovation"
+    ]
+  },
+  {
+    "id": "ioc-pr-10",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "Which claim about cybersecurity is most accurate?",
+    "choices": [
+      "A. One security tool completely eliminates risk",
+      "B. Security involves layers and tradeoffs because no system is perfectly secure",
+      "C. Encryption makes phishing impossible",
+      "D. Strong passwords are useless if a site uses HTTPS"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Security is a layered practice with tradeoffs; no single step removes all risk.",
+    "commonMistake": "Students often overstate one defense as a complete solution.",
+    "studyGuideReference": "IOC > Privacy and Security",
+    "tags": [
+      "practice",
+      "cybersecurity"
+    ]
+  },
+  {
+    "id": "ioc-pr-11",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Why is symmetric encryption harder to use securely between strangers on the Internet?",
+    "choices": [
+      "A. It uses too many colors",
+      "B. Both parties need the same secret key, and securely sharing that key is difficult",
+      "C. It never works for large files",
+      "D. It requires DNS"
+    ],
+    "correctAnswer": "B",
+    "explanation": "The key distribution problem is the major challenge for symmetric encryption over open networks.",
+    "commonMistake": "A common trap is to say symmetric encryption is weak simply because it uses one key.",
+    "studyGuideReference": "IOC > Encryption",
+    "tags": [
+      "practice",
+      "symmetric-key"
+    ]
+  },
+  {
+    "id": "ioc-pr-12",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "medium",
+    "questionType": "vocabulary",
+    "prompt": "What is malware?",
+    "correctAnswer": "Malware is malicious software designed to damage systems, steal data, spy on users, or otherwise act against the user's interests.",
+    "acceptableAnswers": [
+      "malicious software",
+      "steal data",
+      "damage",
+      "spy"
+    ],
+    "explanation": "Malware is a broad category that includes many kinds of harmful software.",
+    "commonMistake": "Students often define malware as only viruses.",
+    "studyGuideReference": "IOC > Privacy and Security",
+    "tags": [
+      "practice",
+      "malware"
+    ]
+  },
+  {
+    "id": "ioc-pr-13",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "Which example best illustrates that more data does not automatically remove bias?",
+    "choices": [
+      "A. A model trained on a much larger dataset collected from the same biased source still gives unfair results",
+      "B. A model runs on a faster computer",
+      "C. A spreadsheet contains more rows than before",
+      "D. A router has more cables"
+    ],
+    "correctAnswer": "A",
+    "explanation": "If the source remains biased, scaling up the same bias can still produce unfair results.",
+    "commonMistake": "The trap is confusing quantity with representativeness.",
+    "studyGuideReference": "IOC > Ownership, Ethics, and Impact",
+    "tags": [
+      "practice",
+      "bias",
+      "data"
+    ]
+  },
+  {
+    "id": "ioc-pr-14",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which action best protects an account even if a password is stolen?",
+    "choices": [
+      "A. Making the username longer",
+      "B. Adding MFA",
+      "C. Using more RGB values",
+      "D. Turning off HTTPS"
+    ],
+    "correctAnswer": "B",
+    "explanation": "MFA adds another barrier even when the password alone is compromised.",
+    "commonMistake": "Students sometimes forget the scenario is 'even if the password is stolen.'",
+    "studyGuideReference": "IOC > Privacy and Security",
+    "tags": [
+      "practice",
+      "mfa"
+    ]
+  },
+  {
+    "id": "ioc-pr-15",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "hard",
+    "questionType": "scenario",
+    "prompt": "A company says its hiring algorithm is fair because it never directly uses race or gender. Why is that claim incomplete?",
+    "correctAnswer": "The model can still learn proxy patterns from other variables or from biased historical outcomes, so fairness requires auditing results, not just omitting a few fields.",
+    "acceptableAnswers": [
+      "proxy variables",
+      "biased history",
+      "audit results",
+      "not enough to remove fields"
+    ],
+    "explanation": "Bias can emerge indirectly through correlated data and decision history.",
+    "commonMistake": "Students often think deleting one sensitive column solves the entire fairness problem.",
+    "studyGuideReference": "IOC > Ownership, Ethics, and Impact",
+    "tags": [
+      "practice",
+      "fairness",
+      "bias"
+    ]
+  },
+  {
+    "id": "trace-1",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "easy",
+    "questionType": "code-trace",
+    "prompt": "What is printed?",
+    "codeSnippet": "var score = 10;\nscore = score + 5;\nconsole.log(score);",
+    "correctAnswer": "15",
+    "acceptableAnswers": [
+      "15"
+    ],
+    "explanation": "The variable starts at 10 and then increases by 5.",
+    "commonMistake": "Students sometimes print the starting value instead of the updated one.",
+    "studyGuideReference": "AAP > Variables, Conditionals, and Boolean Logic",
+    "tags": [
+      "code-trace",
+      "variables"
+    ],
+    "traceTable": [
+      {
+        "step": "Start",
+        "variables": "score = 10",
+        "result": "Initial value"
+      },
+      {
+        "step": "Update",
+        "variables": "score = score + 5",
+        "result": "score becomes 15"
+      },
+      {
+        "step": "Print",
+        "variables": "score = 15",
+        "result": "Output is 15"
+      }
+    ]
+  },
+  {
+    "id": "trace-2",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "code-trace",
+    "prompt": "What does the program display?",
+    "codeSnippet": "var total = 3;\nfor (var i = 0; i < 2; i++) {\n  total = total + 4;\n}\nconsole.log(total);",
+    "correctAnswer": "11",
+    "acceptableAnswers": [
+      "11"
+    ],
+    "explanation": "The loop adds 4 twice, taking total from 3 to 7 to 11.",
+    "commonMistake": "A common mistake is to add 4 only once.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "code-trace",
+      "loops"
+    ],
+    "traceTable": [
+      {
+        "step": "Start",
+        "variables": "total = 3",
+        "result": "Initial total"
+      },
+      {
+        "step": "i = 0",
+        "variables": "total = total + 4",
+        "result": "total becomes 7"
+      },
+      {
+        "step": "i = 1",
+        "variables": "total = total + 4",
+        "result": "total becomes 11"
+      }
+    ]
+  },
+  {
+    "id": "trace-3",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "code-trace",
+    "prompt": "What is printed?",
+    "codeSnippet": "var list = [2, 4, 6];\nconsole.log(list[1]);",
+    "correctAnswer": "4",
+    "acceptableAnswers": [
+      "4"
+    ],
+    "explanation": "JavaScript list indices start at 0, so index 1 refers to the second element.",
+    "commonMistake": "Students often answer 2 because they treat the list as 1-based.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "code-trace",
+      "indexing"
+    ],
+    "traceTable": [
+      {
+        "step": "List",
+        "variables": "list = [2, 4, 6]",
+        "result": "Indices are 0, 1, 2"
+      },
+      {
+        "step": "Access",
+        "variables": "list[1]",
+        "result": "Second element is 4"
+      }
+    ],
+    "apIndexWarning": "App Lab JavaScript lists start at index 0."
+  },
+  {
+    "id": "trace-4",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "code-trace",
+    "prompt": "What does the function call return?",
+    "codeSnippet": "function double(n) {\n  return n * 2;\n}\nvar answer = double(7);",
+    "correctAnswer": "14",
+    "acceptableAnswers": [
+      "14"
+    ],
+    "explanation": "The argument 7 is bound to n, and the function returns 14.",
+    "commonMistake": "Students sometimes return the parameter name instead of the computed value.",
+    "studyGuideReference": "AAP > Functions and Abstraction",
+    "tags": [
+      "code-trace",
+      "functions"
+    ],
+    "traceTable": [
+      {
+        "step": "Call",
+        "variables": "n = 7",
+        "result": "Parameter receives 7"
+      },
+      {
+        "step": "Return",
+        "variables": "n * 2",
+        "result": "Function returns 14"
+      }
+    ]
+  },
+  {
+    "id": "trace-5",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "hard",
+    "questionType": "code-trace",
+    "prompt": "What is the value of sum after the loop?",
+    "codeSnippet": "var sum = 0;\nvar nums = [1, 2, 3, 4];\nfor (var i = 1; i < nums.length; i++) {\n  sum = sum + nums[i];\n}",
+    "correctAnswer": "9",
+    "acceptableAnswers": [
+      "9"
+    ],
+    "explanation": "The loop starts at index 1, so it adds 2 + 3 + 4 and skips the first element.",
+    "commonMistake": "Students often add all four numbers and forget that the loop starts at 1.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "code-trace",
+      "traversal"
+    ],
+    "traceTable": [
+      {
+        "step": "Start",
+        "variables": "sum = 0",
+        "result": "Initial sum"
+      },
+      {
+        "step": "i = 1",
+        "variables": "nums[1] = 2",
+        "result": "sum becomes 2"
+      },
+      {
+        "step": "i = 2",
+        "variables": "nums[2] = 3",
+        "result": "sum becomes 5"
+      },
+      {
+        "step": "i = 3",
+        "variables": "nums[3] = 4",
+        "result": "sum becomes 9"
+      }
+    ]
+  },
+  {
+    "id": "trace-6",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "code-trace",
+    "prompt": "What is displayed?",
+    "codeSnippet": "var word = \"AP\";\nif (word.length > 3) {\n  console.log(\"long\");\n} else {\n  console.log(\"short\");\n}",
+    "correctAnswer": "short",
+    "acceptableAnswers": [
+      "short"
+    ],
+    "explanation": "The string AP has length 2, so the else branch runs.",
+    "commonMistake": "Students sometimes think the letters A and P count as separate words instead of two characters.",
+    "studyGuideReference": "AAP > Variables, Conditionals, and Boolean Logic",
+    "tags": [
+      "code-trace",
+      "conditionals"
+    ],
+    "traceTable": [
+      {
+        "step": "Check length",
+        "variables": "word.length = 2",
+        "result": "2 > 3 is false"
+      },
+      {
+        "step": "Else branch",
+        "variables": "condition false",
+        "result": "Output is short"
+      }
+    ]
+  },
+  {
+    "id": "trace-7",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "medium",
+    "questionType": "code-trace",
+    "prompt": "AP pseudocode warning: what is returned?",
+    "codeSnippet": "PROCEDURE mystery(list)\n{\n  RETURN list[2]\n}\n",
+    "correctAnswer": "the second element of the list",
+    "acceptableAnswers": [
+      "the second element of the list"
+    ],
+    "explanation": "In AP pseudocode, list indices begin at 1, so list[2] refers to the second element.",
+    "commonMistake": "Students often apply JavaScript indexing and say the third element.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "code-trace",
+      "ap-pseudocode"
+    ],
+    "traceTable": [
+      {
+        "step": "AP indexing",
+        "variables": "first element = list[1]",
+        "result": "list[2] is the second element"
+      }
+    ],
+    "apIndexWarning": "AP pseudocode lists start at index 1."
+  },
+  {
+    "id": "trace-8",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "hard",
+    "questionType": "code-trace",
+    "prompt": "What is printed?",
+    "codeSnippet": "var x = 1;\nvar y = 3;\nwhile (x < y) {\n  x++;\n  y--;\n}\nconsole.log(x + \",\" + y);",
+    "correctAnswer": "2,2",
+    "acceptableAnswers": [
+      "2,2"
+    ],
+    "explanation": "After one loop iteration x becomes 2 and y becomes 2, so the condition x < y becomes false.",
+    "commonMistake": "Students often run the loop twice without rechecking the condition after the updates.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "code-trace",
+      "while-loop"
+    ],
+    "traceTable": [
+      {
+        "step": "Start",
+        "variables": "x = 1, y = 3",
+        "result": "1 < 3 is true"
+      },
+      {
+        "step": "Loop body",
+        "variables": "x becomes 2, y becomes 2",
+        "result": "Values update once"
+      },
+      {
+        "step": "Recheck",
+        "variables": "2 < 2",
+        "result": "false -> stop and print 2,2"
+      }
+    ]
+  },
+  {
+    "id": "trace-9",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "code-trace",
+    "prompt": "What does the console show?",
+    "codeSnippet": "function announce(name) {\n  console.log(\"Ready, \" + name);\n}\nannounce(\"Mia\");",
+    "correctAnswer": "Ready, Mia",
+    "acceptableAnswers": [
+      "Ready, Mia"
+    ],
+    "explanation": "The function prints the string with the argument substituted for the parameter.",
+    "commonMistake": "Students sometimes answer just Mia and ignore the rest of the output string.",
+    "studyGuideReference": "CRD > Documentation, Libraries, and APIs",
+    "tags": [
+      "code-trace",
+      "parameters"
+    ],
+    "traceTable": [
+      {
+        "step": "Call",
+        "variables": "name = Mia",
+        "result": "Parameter gets the argument"
+      },
+      {
+        "step": "Print",
+        "variables": "\"Ready, \" + name",
+        "result": "Output is Ready, Mia"
+      }
+    ]
+  },
+  {
+    "id": "trace-10",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "hard",
+    "questionType": "code-trace",
+    "prompt": "What is the final value of found?",
+    "codeSnippet": "var found = false;\nvar nums = [5, 8, 13];\nfor (var i = 0; i < nums.length; i++) {\n  if (nums[i] === 8) {\n    found = true;\n  }\n}",
+    "correctAnswer": "true",
+    "acceptableAnswers": [
+      "true"
+    ],
+    "explanation": "The loop checks each element and sets found to true when it reaches the value 8.",
+    "commonMistake": "Students sometimes think found resets to false later even though there is no code that changes it back.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "code-trace",
+      "search"
+    ],
+    "traceTable": [
+      {
+        "step": "Start",
+        "variables": "found = false",
+        "result": "Initial flag"
+      },
+      {
+        "step": "i = 0",
+        "variables": "nums[0] = 5",
+        "result": "5 !== 8 -> found stays false"
+      },
+      {
+        "step": "i = 1",
+        "variables": "nums[1] = 8",
+        "result": "8 === 8 -> found becomes true"
+      },
+      {
+        "step": "i = 2",
+        "variables": "nums[2] = 13",
+        "result": "found stays true"
+      }
+    ]
+  },
+  {
+    "id": "mixed-1",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A student claims a graph proves that using a study app causes higher AP scores because users of the app scored higher on average. Which response is best?",
+    "choices": [
+      "A. The claim is proven because the graph uses averages",
+      "B. The graph may show correlation, but other factors such as prior preparation could explain the difference",
+      "C. The graph is invalid because apps cannot influence learning",
+      "D. The claim is true only if the data was compressed"
+    ],
+    "correctAnswer": "B",
+    "explanation": "An observed association does not prove causation without stronger evidence and control of confounding variables.",
+    "commonMistake": "The trap is overclaiming from a visual pattern.",
+    "studyGuideReference": "DAT > Data Analysis",
+    "tags": [
+      "mixed-review",
+      "correlation"
+    ]
+  },
+  {
+    "id": "mixed-2",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A programmer chooses binary search to find a value in a list that changes order every time new data is added. What is the main issue?",
+    "choices": [
+      "A. Binary search is too slow",
+      "B. Binary search requires the list to be sorted before searching",
+      "C. Binary search only works with numbers",
+      "D. Binary search cannot return a Boolean"
+    ],
+    "correctAnswer": "B",
+    "explanation": "If the list is not maintained in sorted order, binary search may fail.",
+    "commonMistake": "Students often remember the efficiency but forget the precondition.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "mixed-review",
+      "binary-search"
+    ]
+  },
+  {
+    "id": "mixed-3",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "Which pair correctly matches a problem with the protocol that primarily solves it?",
+    "choices": [
+      "A. DNS -> encrypting web traffic",
+      "B. HTTP -> translating names into addresses",
+      "C. TCP -> reliable ordered packet delivery",
+      "D. IP -> displaying webpage layout"
+    ],
+    "correctAnswer": "C",
+    "explanation": "TCP focuses on reliable ordered delivery. The other pairs mismatch the protocol and the problem.",
+    "commonMistake": "The AP exam loves protocol mix-ups among DNS, HTTP, TCP, UDP, and IP.",
+    "studyGuideReference": "CSN > Packets and Reliability",
+    "tags": [
+      "mixed-review",
+      "protocols"
+    ]
+  },
+  {
+    "id": "mixed-4",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "Which statement about fairness in machine learning is most defensible?",
+    "choices": [
+      "A. Using more data always removes bias",
+      "B. If an algorithm does not use race directly, it cannot be biased",
+      "C. Training data, objective choices, and proxy variables can all affect fairness",
+      "D. Bias only exists when programmers intend it"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Fairness depends on the whole system, including data collection, labels, proxies, and evaluation.",
+    "commonMistake": "Students often reduce fairness to one field or one intention.",
+    "studyGuideReference": "IOC > Ownership, Ethics, and Impact",
+    "tags": [
+      "mixed-review",
+      "fairness"
+    ]
+  },
+  {
+    "id": "mixed-5",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which statement best distinguishes a syntax error from a logic error?",
+    "choices": [
+      "A. Syntax errors always happen on the Internet",
+      "B. Logic errors keep code from being parsed at all",
+      "C. Syntax errors break the program structure; logic errors let the code run but produce the wrong result",
+      "D. They are identical terms"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Syntax errors violate the language rules; logic errors violate the intended algorithm.",
+    "commonMistake": "The trap is grouping all bugs into one type.",
+    "studyGuideReference": "CRD > Development Process",
+    "tags": [
+      "mixed-review",
+      "debugging"
+    ]
+  },
+  {
+    "id": "mixed-6",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A student compresses a song file and says, 'Because the file is smaller, the audio must still be exact.' What should you check first?",
+    "choices": [
+      "A. Whether the format uses lossy or lossless compression",
+      "B. Whether the file uses HTTPS",
+      "C. Whether the file is in a list",
+      "D. Whether the user typed the filename correctly"
+    ],
+    "correctAnswer": "A",
+    "explanation": "Smaller size alone does not tell you whether the original can be reconstructed exactly.",
+    "commonMistake": "The AP trap is to treat compression as one single technique.",
+    "studyGuideReference": "DAT > Text, Images, and Compression",
+    "tags": [
+      "mixed-review",
+      "compression"
+    ]
+  },
+  {
+    "id": "mixed-7",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "A network has more than one path between any two important devices. What idea does this most directly support?",
+    "choices": [
+      "A. Copyright",
+      "B. Redundancy for fault tolerance",
+      "C. Unicode",
+      "D. Parameters"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Extra paths provide resilience when one connection fails.",
+    "commonMistake": "Students often answer 'speed' because the extra path sounds faster.",
+    "studyGuideReference": "CSN > Fault Tolerance and Scale",
+    "tags": [
+      "mixed-review",
+      "redundancy"
+    ]
+  },
+  {
+    "id": "mixed-8",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "Which pair correctly matches the key behavior with the type of encryption?",
+    "choices": [
+      "A. Public key -> the private key is shared with everyone",
+      "B. Symmetric key -> the same secret is used for encrypting and decrypting",
+      "C. Public key -> both keys are public",
+      "D. Symmetric key -> no key exchange challenge exists"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Symmetric systems use the same secret key on both ends.",
+    "commonMistake": "Students frequently swap the roles of public and private keys.",
+    "studyGuideReference": "IOC > Encryption",
+    "tags": [
+      "mixed-review",
+      "encryption"
+    ]
+  },
+  {
+    "id": "mixed-9",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "difficulty": "hard",
+    "questionType": "multiple-choice",
+    "prompt": "A list traversal in JavaScript starts at index 1 instead of index 0. What is the most likely consequence?",
+    "choices": [
+      "A. The last element becomes encrypted",
+      "B. The first element is skipped",
+      "C. The list automatically sorts itself",
+      "D. The loop becomes binary search"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because JavaScript is 0-based, starting at 1 skips the first item.",
+    "commonMistake": "The indexing trap appears constantly across AP questions.",
+    "studyGuideReference": "AAP > Lists, Loops, and Algorithms",
+    "tags": [
+      "mixed-review",
+      "indexing"
+    ]
+  },
+  {
+    "id": "mixed-10",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "difficulty": "medium",
+    "questionType": "multiple-choice",
+    "prompt": "A student uses an external image API and assumes the app no longer needs testing because the image feature was 'already built by experts.' Which response is best?",
+    "choices": [
+      "A. Reuse removes the need for all validation",
+      "B. The app still needs testing because integration, edge cases, and unexpected API responses can create bugs",
+      "C. APIs only work during school hours",
+      "D. Comments are enough to replace testing"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Reused components still need integration testing and error handling in the context of the app that uses them.",
+    "commonMistake": "Students often overtrust prebuilt components.",
+    "studyGuideReference": "CRD > Documentation, Libraries, and APIs",
+    "tags": [
+      "mixed-review",
+      "api",
+      "testing"
+    ]
+  }
+]

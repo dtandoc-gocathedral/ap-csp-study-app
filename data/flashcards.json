@@ -1,0 +1,242 @@
+[
+  {
+    "id": "fc-1",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "term": "Input",
+    "definition": "Data sent into a program from a user, sensor, file, or another system.",
+    "example": "Typing a temperature into a converter is input."
+  },
+  {
+    "id": "fc-2",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "term": "Output",
+    "definition": "Information a program sends out after processing.",
+    "example": "A score shown on screen is output."
+  },
+  {
+    "id": "fc-3",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "term": "Event-driven programming",
+    "definition": "A style where code runs when an event happens.",
+    "example": "A button click triggers the answer check."
+  },
+  {
+    "id": "fc-4",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "term": "API",
+    "definition": "A defined way for software components to communicate.",
+    "example": "A map API returns directions for an app."
+  },
+  {
+    "id": "fc-5",
+    "category": "CRD",
+    "categoryLabel": "Creative Development",
+    "term": "Library",
+    "definition": "Reusable prewritten code that a programmer can call.",
+    "example": "A graphing library draws a chart from data."
+  },
+  {
+    "id": "fc-6",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "term": "Bit",
+    "definition": "A single binary digit: 0 or 1.",
+    "example": "Eight bits make one byte."
+  },
+  {
+    "id": "fc-7",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "term": "Overflow",
+    "definition": "A value is too large for the available number of bits.",
+    "example": "A 4-bit number cannot store every integer."
+  },
+  {
+    "id": "fc-8",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "term": "Round-off error",
+    "definition": "Approximation caused by limited precision.",
+    "example": "A decimal may be stored close to, but not exactly, its real value."
+  },
+  {
+    "id": "fc-9",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "term": "Unicode",
+    "definition": "A character encoding system for many world languages and symbols.",
+    "example": "Unicode can store characters beyond ASCII."
+  },
+  {
+    "id": "fc-10",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "term": "Lossless compression",
+    "definition": "Compression that can restore the original data exactly.",
+    "example": "ZIP files use lossless compression."
+  },
+  {
+    "id": "fc-11",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "term": "Lossy compression",
+    "definition": "Compression that removes some data permanently to reduce size.",
+    "example": "JPEG images often use lossy compression."
+  },
+  {
+    "id": "fc-12",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "term": "Correlation",
+    "definition": "A relationship where two variables change together.",
+    "example": "Two trends can match without one causing the other."
+  },
+  {
+    "id": "fc-13",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "term": "Causation",
+    "definition": "A relationship where one factor directly causes another.",
+    "example": "Controlled evidence is needed to claim causation."
+  },
+  {
+    "id": "fc-14",
+    "category": "DAT",
+    "categoryLabel": "Data",
+    "term": "Algorithmic bias",
+    "definition": "Unfair patterns in data-driven systems.",
+    "example": "A model trained on biased admissions data may repeat bias."
+  },
+  {
+    "id": "fc-15",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "term": "Variable",
+    "definition": "A named place to store a value.",
+    "example": "score might change after each question."
+  },
+  {
+    "id": "fc-16",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "term": "Parameter",
+    "definition": "A placeholder variable in a function definition.",
+    "example": "In calcTax(price, rate), price is a parameter."
+  },
+  {
+    "id": "fc-17",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "term": "Argument",
+    "definition": "The actual value passed into a function call.",
+    "example": "calcTax(50, 0.07) passes 50 as an argument."
+  },
+  {
+    "id": "fc-18",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "term": "Return value",
+    "definition": "The value a function sends back to the caller.",
+    "example": "return total gives the caller the computed total."
+  },
+  {
+    "id": "fc-19",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "term": "Traversal",
+    "definition": "Visiting every element in a list.",
+    "example": "A loop that checks every score performs a traversal."
+  },
+  {
+    "id": "fc-20",
+    "category": "AAP",
+    "categoryLabel": "Algorithms and Programming",
+    "term": "Binary search",
+    "definition": "A search algorithm that halves a sorted search space each step.",
+    "example": "It only works correctly on sorted lists."
+  },
+  {
+    "id": "fc-21",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "term": "Packet",
+    "definition": "A chunk of data sent across a network.",
+    "example": "A large image is split into many packets."
+  },
+  {
+    "id": "fc-22",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "term": "DNS",
+    "definition": "The system that translates domain names to IP addresses.",
+    "example": "DNS helps a browser find a server."
+  },
+  {
+    "id": "fc-23",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "term": "TCP",
+    "definition": "A protocol that emphasizes reliable, ordered delivery.",
+    "example": "Downloading a file usually relies on TCP."
+  },
+  {
+    "id": "fc-24",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "term": "UDP",
+    "definition": "A protocol with lower overhead and no delivery guarantee.",
+    "example": "Real-time game updates often use UDP."
+  },
+  {
+    "id": "fc-25",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "term": "Redundancy",
+    "definition": "Extra components or paths that improve reliability.",
+    "example": "Multiple network paths help avoid a single point of failure."
+  },
+  {
+    "id": "fc-26",
+    "category": "CSN",
+    "categoryLabel": "Computing Systems and Networks",
+    "term": "Fault tolerance",
+    "definition": "A system's ability to keep working when part of it fails.",
+    "example": "A network reroutes traffic around a broken link."
+  },
+  {
+    "id": "fc-27",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "term": "PII",
+    "definition": "Personally identifiable information.",
+    "example": "A student ID number tied to a name is PII."
+  },
+  {
+    "id": "fc-28",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "term": "Phishing",
+    "definition": "A fake message or website designed to steal information.",
+    "example": "A fake bank email asks for a password reset."
+  },
+  {
+    "id": "fc-29",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "term": "Public key encryption",
+    "definition": "Encryption using a public key for locking and a private key for unlocking.",
+    "example": "Anyone may know the public key, but the private key stays secret."
+  },
+  {
+    "id": "fc-30",
+    "category": "IOC",
+    "categoryLabel": "Impact of Computing",
+    "term": "Creative Commons",
+    "definition": "Licenses that let creators specify allowed reuse.",
+    "example": "A CC BY image can be reused with attribution."
+  }
+]

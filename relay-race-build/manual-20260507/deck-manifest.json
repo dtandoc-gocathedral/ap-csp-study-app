@@ -1,0 +1,975 @@
+{
+  "outputPptx": "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/CSP Relay Race Game Display.pptx",
+  "contactSheet": "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/contact-sheet.png",
+  "previewPaths": [
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-01.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-02.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-03.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-04.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-05.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-06.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-07.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-08.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-09.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-10.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-11.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-12.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-13.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-14.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-15.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-16.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-17.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-18.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-19.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-20.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-21.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-22.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-23.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-24.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-25.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-26.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-27.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-28.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-29.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-30.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-31.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-32.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-33.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-34.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-35.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-36.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-37.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-38.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-39.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-40.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-41.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-42.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-43.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-44.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-45.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-46.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-47.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-48.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-49.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-50.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-51.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-52.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-53.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-54.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-55.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-56.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-57.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-58.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-59.png",
+    "/Users/dtandoc/Documents/Codex/2026-05-07/files-mentioned-by-the-user-ap/relay-race-build/manual-20260507/preview/slide-60.png"
+  ],
+  "slideKeys": {
+    "cover": 1,
+    "howto": 2,
+    "scoreboard": 3,
+    "menu": 4,
+    "round-1": 5,
+    "q-1": 6,
+    "a-1": 7,
+    "q-2": 8,
+    "a-2": 9,
+    "q-3": 10,
+    "a-3": 11,
+    "q-4": 12,
+    "a-4": 13,
+    "round-2": 14,
+    "q-5": 15,
+    "a-5": 16,
+    "q-6": 17,
+    "a-6": 18,
+    "q-7": 19,
+    "a-7": 20,
+    "q-8": 21,
+    "a-8": 22,
+    "round-3": 23,
+    "q-9": 24,
+    "a-9": 25,
+    "q-10": 26,
+    "a-10": 27,
+    "q-11": 28,
+    "a-11": 29,
+    "q-12": 30,
+    "a-12": 31,
+    "round-4": 32,
+    "q-13": 33,
+    "a-13": 34,
+    "q-14": 35,
+    "a-14": 36,
+    "q-15": 37,
+    "a-15": 38,
+    "q-16": 39,
+    "a-16": 40,
+    "round-5": 41,
+    "q-17": 42,
+    "a-17": 43,
+    "q-18": 44,
+    "a-18": 45,
+    "q-19": 46,
+    "a-19": 47,
+    "q-20": 48,
+    "a-20": 49,
+    "lightning-intro": 50,
+    "lq-1": 51,
+    "la-1": 52,
+    "lq-2": 53,
+    "la-2": 54,
+    "lq-3": 55,
+    "la-3": 56,
+    "lq-4": 57,
+    "la-4": 58,
+    "lq-5": 59,
+    "la-5": 60
+  },
+  "navLinks": [
+    {
+      "slideNumber": 1,
+      "shapeName": "btn-start",
+      "targetSlideNumber": 2
+    },
+    {
+      "slideNumber": 2,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 2,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 3
+    },
+    {
+      "slideNumber": 3,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 3,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 5
+    },
+    {
+      "slideNumber": 4,
+      "shapeName": "menu-score",
+      "targetSlideNumber": 3
+    },
+    {
+      "slideNumber": 4,
+      "shapeName": "menu-r1",
+      "targetSlideNumber": 5
+    },
+    {
+      "slideNumber": 4,
+      "shapeName": "menu-r2",
+      "targetSlideNumber": 14
+    },
+    {
+      "slideNumber": 4,
+      "shapeName": "menu-r3",
+      "targetSlideNumber": 23
+    },
+    {
+      "slideNumber": 4,
+      "shapeName": "menu-r4",
+      "targetSlideNumber": 32
+    },
+    {
+      "slideNumber": 4,
+      "shapeName": "menu-r5",
+      "targetSlideNumber": 41
+    },
+    {
+      "slideNumber": 4,
+      "shapeName": "menu-lightning",
+      "targetSlideNumber": 50
+    },
+    {
+      "slideNumber": 5,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 5,
+      "shapeName": "btn-start",
+      "targetSlideNumber": 6
+    },
+    {
+      "slideNumber": 14,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 14,
+      "shapeName": "btn-start",
+      "targetSlideNumber": 15
+    },
+    {
+      "slideNumber": 23,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 23,
+      "shapeName": "btn-start",
+      "targetSlideNumber": 24
+    },
+    {
+      "slideNumber": 32,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 32,
+      "shapeName": "btn-start",
+      "targetSlideNumber": 33
+    },
+    {
+      "slideNumber": 41,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 41,
+      "shapeName": "btn-start",
+      "targetSlideNumber": 42
+    },
+    {
+      "slideNumber": 6,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 6,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 5
+    },
+    {
+      "slideNumber": 6,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 7
+    },
+    {
+      "slideNumber": 7,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 7,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 6
+    },
+    {
+      "slideNumber": 7,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 8
+    },
+    {
+      "slideNumber": 8,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 8,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 5
+    },
+    {
+      "slideNumber": 8,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 9
+    },
+    {
+      "slideNumber": 9,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 9,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 8
+    },
+    {
+      "slideNumber": 9,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 10
+    },
+    {
+      "slideNumber": 10,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 10,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 5
+    },
+    {
+      "slideNumber": 10,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 11
+    },
+    {
+      "slideNumber": 11,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 11,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 10
+    },
+    {
+      "slideNumber": 11,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 12
+    },
+    {
+      "slideNumber": 12,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 12,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 5
+    },
+    {
+      "slideNumber": 12,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 13
+    },
+    {
+      "slideNumber": 13,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 13,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 12
+    },
+    {
+      "slideNumber": 13,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 15
+    },
+    {
+      "slideNumber": 15,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 15,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 14
+    },
+    {
+      "slideNumber": 15,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 16
+    },
+    {
+      "slideNumber": 16,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 16,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 15
+    },
+    {
+      "slideNumber": 16,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 17
+    },
+    {
+      "slideNumber": 17,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 17,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 14
+    },
+    {
+      "slideNumber": 17,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 18
+    },
+    {
+      "slideNumber": 18,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 18,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 17
+    },
+    {
+      "slideNumber": 18,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 19
+    },
+    {
+      "slideNumber": 19,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 19,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 14
+    },
+    {
+      "slideNumber": 19,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 20
+    },
+    {
+      "slideNumber": 20,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 20,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 19
+    },
+    {
+      "slideNumber": 20,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 21
+    },
+    {
+      "slideNumber": 21,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 21,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 14
+    },
+    {
+      "slideNumber": 21,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 22
+    },
+    {
+      "slideNumber": 22,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 22,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 21
+    },
+    {
+      "slideNumber": 22,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 24
+    },
+    {
+      "slideNumber": 24,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 24,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 23
+    },
+    {
+      "slideNumber": 24,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 25
+    },
+    {
+      "slideNumber": 25,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 25,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 24
+    },
+    {
+      "slideNumber": 25,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 26
+    },
+    {
+      "slideNumber": 26,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 26,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 23
+    },
+    {
+      "slideNumber": 26,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 27
+    },
+    {
+      "slideNumber": 27,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 27,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 26
+    },
+    {
+      "slideNumber": 27,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 28
+    },
+    {
+      "slideNumber": 28,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 28,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 23
+    },
+    {
+      "slideNumber": 28,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 29
+    },
+    {
+      "slideNumber": 29,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 29,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 28
+    },
+    {
+      "slideNumber": 29,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 30
+    },
+    {
+      "slideNumber": 30,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 30,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 23
+    },
+    {
+      "slideNumber": 30,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 31
+    },
+    {
+      "slideNumber": 31,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 31,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 30
+    },
+    {
+      "slideNumber": 31,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 33
+    },
+    {
+      "slideNumber": 33,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 33,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 32
+    },
+    {
+      "slideNumber": 33,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 34
+    },
+    {
+      "slideNumber": 34,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 34,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 33
+    },
+    {
+      "slideNumber": 34,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 35
+    },
+    {
+      "slideNumber": 35,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 35,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 32
+    },
+    {
+      "slideNumber": 35,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 36
+    },
+    {
+      "slideNumber": 36,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 36,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 35
+    },
+    {
+      "slideNumber": 36,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 37
+    },
+    {
+      "slideNumber": 37,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 37,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 32
+    },
+    {
+      "slideNumber": 37,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 38
+    },
+    {
+      "slideNumber": 38,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 38,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 37
+    },
+    {
+      "slideNumber": 38,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 39
+    },
+    {
+      "slideNumber": 39,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 39,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 32
+    },
+    {
+      "slideNumber": 39,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 40
+    },
+    {
+      "slideNumber": 40,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 40,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 39
+    },
+    {
+      "slideNumber": 40,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 42
+    },
+    {
+      "slideNumber": 42,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 42,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 41
+    },
+    {
+      "slideNumber": 42,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 43
+    },
+    {
+      "slideNumber": 43,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 43,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 42
+    },
+    {
+      "slideNumber": 43,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 44
+    },
+    {
+      "slideNumber": 44,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 44,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 41
+    },
+    {
+      "slideNumber": 44,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 45
+    },
+    {
+      "slideNumber": 45,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 45,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 44
+    },
+    {
+      "slideNumber": 45,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 46
+    },
+    {
+      "slideNumber": 46,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 46,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 41
+    },
+    {
+      "slideNumber": 46,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 47
+    },
+    {
+      "slideNumber": 47,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 47,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 46
+    },
+    {
+      "slideNumber": 47,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 48
+    },
+    {
+      "slideNumber": 48,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 48,
+      "shapeName": "btn-round",
+      "targetSlideNumber": 41
+    },
+    {
+      "slideNumber": 48,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 49
+    },
+    {
+      "slideNumber": 49,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 49,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 48
+    },
+    {
+      "slideNumber": 49,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 50
+    },
+    {
+      "slideNumber": 50,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 50,
+      "shapeName": "btn-start",
+      "targetSlideNumber": 51
+    },
+    {
+      "slideNumber": 51,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 51,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 52
+    },
+    {
+      "slideNumber": 52,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 52,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 51
+    },
+    {
+      "slideNumber": 52,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 53
+    },
+    {
+      "slideNumber": 53,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 53,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 54
+    },
+    {
+      "slideNumber": 54,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 54,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 53
+    },
+    {
+      "slideNumber": 54,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 55
+    },
+    {
+      "slideNumber": 55,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 55,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 56
+    },
+    {
+      "slideNumber": 56,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 56,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 55
+    },
+    {
+      "slideNumber": 56,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 57
+    },
+    {
+      "slideNumber": 57,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 57,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 58
+    },
+    {
+      "slideNumber": 58,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 58,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 57
+    },
+    {
+      "slideNumber": 58,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 59
+    },
+    {
+      "slideNumber": 59,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 59,
+      "shapeName": "btn-reveal",
+      "targetSlideNumber": 60
+    },
+    {
+      "slideNumber": 60,
+      "shapeName": "btn-menu",
+      "targetSlideNumber": 4
+    },
+    {
+      "slideNumber": 60,
+      "shapeName": "btn-back",
+      "targetSlideNumber": 59
+    },
+    {
+      "slideNumber": 60,
+      "shapeName": "btn-next",
+      "targetSlideNumber": 3
+    }
+  ]
+}
